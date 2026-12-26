@@ -1,0 +1,134 @@
+[
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_D_sar20",
+    "modality_budget": "None",
+    "model": "xgboost",
+    "n_pcap_sel": 1,
+    "n_sar_sel": 19,
+    "f1_macro": 0.55,
+    "f1_eval": 0.6875,
+    "accuracy": 0.9648,
+    "per_class_f1": {
+      "Benign": 0.9821192693063565,
+      "DarkNexus": 0.5144529820709842,
+      "Gafgyt": 0.2739806394837196,
+      "Generic": 0.0,
+      "Mirai": 0.979604932642662
+    },
+    "darknexus_f1": 0.5144529820709842,
+    "gafgyt_f1": 0.2739806394837196,
+    "train_rows": 447987,
+    "train_time_s": 8.76
+  },
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_D_sar20",
+    "modality_budget": "None",
+    "model": "rf",
+    "n_pcap_sel": 1,
+    "n_sar_sel": 19,
+    "f1_macro": 0.4277,
+    "f1_eval": 0.5346,
+    "accuracy": 0.9597,
+    "per_class_f1": {
+      "Benign": 0.9988531734329434,
+      "DarkNexus": 0.16280806572068707,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.9767463351115219
+    },
+    "darknexus_f1": 0.16280806572068707,
+    "gafgyt_f1": 0.0,
+    "train_rows": 447987,
+    "train_time_s": 12.03
+  },
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_D_sar20",
+    "modality_budget": "None",
+    "model": "lgbm",
+    "n_pcap_sel": 1,
+    "n_sar_sel": 19,
+    "f1_macro": 0.5258,
+    "f1_eval": 0.6572,
+    "accuracy": 0.965,
+    "per_class_f1": {
+      "Benign": 0.985171275011332,
+      "DarkNexus": 0.37664934026389446,
+      "Gafgyt": 0.2872078720787208,
+      "Generic": 0.0,
+      "Mirai": 0.9797441589129492
+    },
+    "darknexus_f1": 0.37664934026389446,
+    "gafgyt_f1": 0.2872078720787208,
+    "train_rows": 447987,
+    "train_time_s": 14.41
+  },
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_B_sar15",
+    "modality_budget": "{'sar_': 15, '': 5}",
+    "model": "xgboost",
+    "n_pcap_sel": 5,
+    "n_sar_sel": 15,
+    "f1_macro": 0.4834,
+    "f1_eval": 0.6043,
+    "accuracy": 0.9644,
+    "per_class_f1": {
+      "Benign": 0.9996720666360596,
+      "DarkNexus": 0.43786071565986917,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.9794764283523584
+    },
+    "darknexus_f1": 0.43786071565986917,
+    "gafgyt_f1": 0.0,
+    "train_rows": 447987,
+    "train_time_s": 8.78
+  },
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_B_sar15",
+    "modality_budget": "{'sar_': 15, '': 5}",
+    "model": "rf",
+    "n_pcap_sel": 5,
+    "n_sar_sel": 15,
+    "f1_macro": 0.4279,
+    "f1_eval": 0.5349,
+    "accuracy": 0.9599,
+    "per_class_f1": {
+      "Benign": 1.0,
+      "DarkNexus": 0.16280806572068707,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.9768967472333634
+    },
+    "darknexus_f1": 0.16280806572068707,
+    "gafgyt_f1": 0.0,
+    "train_rows": 447987,
+    "train_time_s": 13.54
+  },
+  {
+    "experiment": "tiered_smote",
+    "smote_config": "tiered_B_sar15",
+    "modality_budget": "{'sar_': 15, '': 5}",
+    "model": "lgbm",
+    "n_pcap_sel": 5,
+    "n_sar_sel": 15,
+    "f1_macro": 0.4525,
+    "f1_eval": 0.5656,
+    "accuracy": 0.9616,
+    "per_class_f1": {
+      "Benign": 0.9997376361012724,
+      "DarkNexus": 0.28474862695395015,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.977849084815241
+    },
+    "darknexus_f1": 0.28474862695395015,
+    "gafgyt_f1": 0.0,
+    "train_rows": 447987,
+    "train_time_s": 13.86
+  }
+]

@@ -1,0 +1,681 @@
+{
+  "scenario": "mipsel_jun_to_sep",
+  "arch": "mipsel",
+  "seed": 45,
+  "class_names": [
+    "Benign",
+    "DarkNexus",
+    "Gafgyt",
+    "Generic",
+    "Mirai",
+    "Rudedevil"
+  ],
+  "n_heldout_hashes": 897,
+  "results": {
+    "xgboost/full": {
+      "f1_eval": 0.8025854827534903,
+      "f1_macro": 0.6420683862027923,
+      "per_class_f1": {
+        "Benign": 0.9992469139844798,
+        "DarkNexus": 0.4399839421918908,
+        "Gafgyt": 0.7843822843822844,
+        "Generic": 0.0,
+        "Mirai": 0.9867287904553059
+      },
+      "family_macro_f1": 0.7370316723431604,
+      "hash": {
+        "f1_eval": 0.8765931609913338,
+        "f1_macro": 0.7012745287930671,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.7692307692307693,
+          "Gafgyt": 0.75,
+          "Generic": 0.0,
+          "Mirai": 0.9881956155143339
+        },
+        "family_macro_f1": 0.8358087949150343,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.5663322185061316,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.5714285714285714,
+            "own_family_recall": 0.5
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.5657596371882087,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 389,
+          "DarkNexus": 1,
+          "Gafgyt": 8,
+          "Mirai": 499
+        }
+      },
+      "n_features": 130,
+      "train_s": 10.2
+    },
+    "xgboost/no_hoststate": {
+      "f1_eval": 0.8194416739177418,
+      "f1_macro": 0.6555533391341934,
+      "per_class_f1": {
+        "Benign": 0.9992469139844798,
+        "DarkNexus": 0.4421052631578947,
+        "Gafgyt": 0.8490328006728343,
+        "Generic": 0.0,
+        "Mirai": 0.9873817178557585
+      },
+      "family_macro_f1": 0.7595065938954958,
+      "hash": {
+        "f1_eval": 0.8352407664857302,
+        "f1_macro": 0.6681926131885841,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.5,
+          "Gafgyt": 0.8571428571428571,
+          "Generic": 0.0,
+          "Mirai": 0.984873949579832
+        },
+        "family_macro_f1": 0.780672268907563,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.21739130434782608,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.2857142857142857,
+            "own_family_recall": 0.2857142857142857
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.21541950113378686,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 702,
+          "DarkNexus": 2,
+          "Mirai": 193
+        }
+      },
+      "n_features": 106,
+      "train_s": 8.8
+    },
+    "xgboost/behaviour": {
+      "f1_eval": 0.783945567238492,
+      "f1_macro": 0.6271564537907935,
+      "per_class_f1": {
+        "Benign": 0.9980001967019637,
+        "DarkNexus": 0.3026267110617832,
+        "Gafgyt": 0.8490328006728343,
+        "Generic": 0.0,
+        "Mirai": 0.9861225605173867
+      },
+      "family_macro_f1": 0.7125940240840013,
+      "hash": {
+        "f1_eval": 0.8645014295699227,
+        "f1_macro": 0.6916011436559382,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.6153846153846154,
+          "Gafgyt": 0.8571428571428571,
+          "Generic": 0.0,
+          "Mirai": 0.9865319865319865
+        },
+        "family_macro_f1": 0.8196864863531531,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.7369007803790413,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.7142857142857143,
+            "own_family_recall": 0.7142857142857143
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.7369614512471655,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 236,
+          "DarkNexus": 7,
+          "Gafgyt": 15,
+          "Generic": 8,
+          "Mirai": 630,
+          "Rudedevil": 1
+        }
+      },
+      "n_features": 92,
+      "train_s": 7.9
+    },
+    "xgboost/pcap": {
+      "f1_eval": 0.4906524834873186,
+      "f1_macro": 0.4274129525219421,
+      "per_class_f1": {
+        "Benign": 0.9641159771618131,
+        "DarkNexus": 0.0,
+        "Gafgyt": 0.026988636363636364,
+        "Generic": 0.17445482866043613,
+        "Mirai": 0.971505320423825
+      },
+      "family_macro_f1": 0.3328313189291538,
+      "hash": {
+        "f1_eval": 0.49459234608985025,
+        "f1_macro": 0.3956738768718802,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.0,
+          "Gafgyt": 0.0,
+          "Generic": 0.0,
+          "Mirai": 0.978369384359401
+        },
+        "family_macro_f1": 0.3261231281198003,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 1.0,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.89520624303233,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 1.0,
+            "own_family_recall": 1.0
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.8934240362811792,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 94,
+          "Mirai": 803
+        }
+      },
+      "n_features": 28,
+      "train_s": 7.5
+    },
+    "rf/full": {
+      "f1_eval": 0.7714851615629197,
+      "f1_macro": 0.6171881292503357,
+      "per_class_f1": {
+        "Benign": 0.9992469139844798,
+        "DarkNexus": 0.25033768572714993,
+        "Gafgyt": 0.8490328006728343,
+        "Generic": 0.0,
+        "Mirai": 0.9873232458672145
+      },
+      "family_macro_f1": 0.6955645774223996,
+      "hash": {
+        "f1_eval": 0.847030210756422,
+        "f1_macro": 0.6776241686051376,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.5454545454545454,
+          "Gafgyt": 0.8571428571428571,
+          "Generic": 0.0,
+          "Mirai": 0.9865771812080537
+        },
+        "family_macro_f1": 0.796391527935152,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.6031215161649944,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.42857142857142855,
+            "own_family_recall": 0.42857142857142855
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.6054421768707483,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 356,
+          "Gafgyt": 1,
+          "Mirai": 540
+        }
+      },
+      "n_features": 130,
+      "train_s": 33.3
+    },
+    "rf/behaviour": {
+      "f1_eval": 0.7437904890156088,
+      "f1_macro": 0.5950323912124871,
+      "per_class_f1": {
+        "Benign": 0.9980001967019637,
+        "DarkNexus": 0.14155906264945003,
+        "Gafgyt": 0.8490328006728343,
+        "Generic": 0.0,
+        "Mirai": 0.9865698960381875
+      },
+      "family_macro_f1": 0.6590539197868239,
+      "hash": {
+        "f1_eval": 0.8102534348696668,
+        "f1_macro": 0.6482027478957335,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.4,
+          "Gafgyt": 0.8571428571428571,
+          "Generic": 0.0,
+          "Mirai": 0.9849246231155779
+        },
+        "family_macro_f1": 0.7473558267528118,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.6677814938684504,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.6428571428571429,
+            "own_family_recall": 0.6428571428571429
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.6678004535147393,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 298,
+          "Gafgyt": 4,
+          "Mirai": 595
+        }
+      },
+      "n_features": 92,
+      "train_s": 29.4
+    },
+    "lgbm/full": {
+      "f1_eval": 0.8241988506448055,
+      "f1_macro": 0.6593590805158444,
+      "per_class_f1": {
+        "Benign": 0.9983285812604463,
+        "DarkNexus": 0.6041666666666666,
+        "Gafgyt": 0.708794102159031,
+        "Generic": 0.0,
+        "Mirai": 0.985506052493078
+      },
+      "family_macro_f1": 0.7661556071062585,
+      "hash": {
+        "f1_eval": 0.855068554435643,
+        "f1_macro": 0.6840548435485144,
+        "per_class_f1": {
+          "Benign": 0.9978902953586498,
+          "DarkNexus": 0.7692307692307693,
+          "Gafgyt": 0.6666666666666666,
+          "Generic": 0.0,
+          "Mirai": 0.9864864864864865
+        },
+        "family_macro_f1": 0.8074613074613075,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9957894736842106,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.07803790412486064,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 0.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.14285714285714285,
+            "own_family_recall": 0.14285714285714285
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.07709750566893424,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 827,
+          "DarkNexus": 2,
+          "Gafgyt": 2,
+          "Mirai": 66
+        }
+      },
+      "n_features": 130,
+      "train_s": 18.3
+    },
+    "lgbm/no_hoststate": {
+      "f1_eval": 0.7938998608024787,
+      "f1_macro": 0.6351198886419829,
+      "per_class_f1": {
+        "Benign": 0.9665547602457718,
+        "DarkNexus": 0.623875224955009,
+        "Gafgyt": 0.6060606060606061,
+        "Generic": 0.0,
+        "Mirai": 0.9791088519485277
+      },
+      "family_macro_f1": 0.7363482276547143,
+      "hash": {
+        "f1_eval": 0.8404888064756486,
+        "f1_macro": 0.6723910451805188,
+        "per_class_f1": {
+          "Benign": 0.9978947368421053,
+          "DarkNexus": 0.7142857142857143,
+          "Gafgyt": 0.6666666666666666,
+          "Generic": 0.0,
+          "Mirai": 0.9831081081081081
+        },
+        "family_macro_f1": 0.7880201630201631,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 0.996742671009772,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.013377926421404682,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 0.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.0,
+            "own_family_recall": 0.0
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.013605442176870748,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 885,
+          "Generic": 11,
+          "Mirai": 1
+        }
+      },
+      "n_features": 106,
+      "train_s": 20.0
+    },
+    "lgbm/behaviour": {
+      "f1_eval": 0.7000119444977184,
+      "f1_macro": 0.5600095555981748,
+      "per_class_f1": {
+        "Benign": 0.9951820654845793,
+        "DarkNexus": 0.47877984084880637,
+        "Gafgyt": 0.3487437185929648,
+        "Generic": 0.0,
+        "Mirai": 0.9773421530645228
+      },
+      "family_macro_f1": 0.6016219041687646,
+      "hash": {
+        "f1_eval": 0.7309085745120304,
+        "f1_macro": 0.5847268596096243,
+        "per_class_f1": {
+          "Benign": 0.9968387776606955,
+          "DarkNexus": 0.6153846153846154,
+          "Gafgyt": 0.3333333333333333,
+          "Generic": 0.0,
+          "Mirai": 0.9780775716694773
+        },
+        "family_macro_f1": 0.6422651734624752,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 0.996742671009772,
+      "in_campaign_benign_specificity": 0.9957894736842106,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.6465997770345596,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.42857142857142855,
+            "own_family_recall": 0.21428571428571427
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.6496598639455783,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 317,
+          "DarkNexus": 3,
+          "Gafgyt": 156,
+          "Generic": 11,
+          "Mirai": 410
+        }
+      },
+      "n_features": 92,
+      "train_s": 23.5
+    },
+    "lgbm/pcap": {
+      "f1_eval": 0.48983128146807237,
+      "f1_macro": 0.4306137638222884,
+      "per_class_f1": {
+        "Benign": 0.9566731141199226,
+        "DarkNexus": 0.0027637033625057578,
+        "Gafgyt": 0.03183203521842194,
+        "Generic": 0.19374369323915236,
+        "Mirai": 0.9680562731714392
+      },
+      "family_macro_f1": 0.334217337250789,
+      "hash": {
+        "f1_eval": 0.49459234608985025,
+        "f1_macro": 0.3956738768718802,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.0,
+          "Gafgyt": 0.0,
+          "Generic": 0.0,
+          "Mirai": 0.978369384359401
+        },
+        "family_macro_f1": 0.3261231281198003,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 1.0,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.8929765886287625,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 1.0,
+            "own_family_recall": 1.0
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.891156462585034,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 96,
+          "Mirai": 801
+        }
+      },
+      "n_features": 28,
+      "train_s": 9.9
+    },
+    "mlp/full": {
+      "f1_eval": 0.634339561532455,
+      "f1_macro": 0.507471649225964,
+      "per_class_f1": {
+        "Benign": 0.9999672828398495,
+        "DarkNexus": 0.0,
+        "Gafgyt": 0.5669755686604886,
+        "Generic": 0.0,
+        "Mirai": 0.9704153946294819
+      },
+      "family_macro_f1": 0.5124636544299902,
+      "hash": {
+        "f1_eval": 0.6165254237288136,
+        "f1_macro": 0.49322033898305084,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.0,
+          "Gafgyt": 0.5,
+          "Generic": 0.0,
+          "Mirai": 0.9661016949152542
+        },
+        "family_macro_f1": 0.48870056497175146,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 1.0,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.6399108138238573,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.7142857142857143,
+            "own_family_recall": 0.7142857142857143
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.6383219954648526,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 323,
+          "Gafgyt": 1,
+          "Mirai": 573
+        }
+      },
+      "n_features": 130,
+      "train_s": 111.0
+    },
+    "mlp/behaviour": {
+      "f1_eval": 0.6428216663901568,
+      "f1_macro": 0.5142573331121254,
+      "per_class_f1": {
+        "Benign": 0.9988536241852544,
+        "DarkNexus": 0.0,
+        "Gafgyt": 0.5999489405157008,
+        "Generic": 0.0,
+        "Mirai": 0.9724841008596721
+      },
+      "family_macro_f1": 0.5241443471251243,
+      "hash": {
+        "f1_eval": 0.6588274738959671,
+        "f1_macro": 0.5270619791167737,
+        "per_class_f1": {
+          "Benign": 0.9989462592202318,
+          "DarkNexus": 0.0,
+          "Gafgyt": 0.6666666666666666,
+          "Generic": 0.0,
+          "Mirai": 0.9696969696969697
+        },
+        "family_macro_f1": 0.5454545454545454,
+        "n_hashes": 782
+      },
+      "in_campaign_malware_detect_rate": 1.0,
+      "in_campaign_benign_specificity": 0.9978947368421053,
+      "heldout": {
+        "n_hashes": 897,
+        "detected_as_malware": 0.7681159420289855,
+        "per_label": {
+          "Agent": {
+            "n": 1,
+            "detected_as_malware": 1.0,
+            "own_family_recall": null
+          },
+          "Mirai": {
+            "n": 14,
+            "detected_as_malware": 0.8571428571428571,
+            "own_family_recall": 0.8571428571428571
+          },
+          "Unknown": {
+            "n": 882,
+            "detected_as_malware": 0.7664399092970522,
+            "own_family_recall": null
+          }
+        },
+        "pred_counts": {
+          "Benign": 208,
+          "Gafgyt": 3,
+          "Mirai": 686
+        }
+      },
+      "n_features": 92,
+      "train_s": 180.8
+    }
+  }
+}

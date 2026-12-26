@@ -1,0 +1,43 @@
+{
+  "caos": {
+    "experiment": "fusion_smart",
+    "model": "caos",
+    "n_runs": 10,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "accuracy_mean": 0.942089,
+    "accuracy_std": 0.009127,
+    "f1_macro_mean": 0.461413,
+    "f1_macro_std": 0.064288,
+    "f1_eval_mean": 0.534359,
+    "f1_eval_std": 0.052154,
+    "f1_weighted_mean": 0.933037,
+    "f1_weighted_std": 0.012518,
+    "precision_macro_mean": 0.471236,
+    "precision_macro_std": 0.066602,
+    "precision_weighted_mean": 0.925331,
+    "precision_weighted_std": 0.016729,
+    "recall_macro_mean": 0.465405,
+    "recall_macro_std": 0.072386,
+    "recall_weighted_mean": 0.942089,
+    "recall_weighted_std": 0.009127,
+    "roc_auc_macro_mean": 0.767557,
+    "roc_auc_macro_std": 0.081551,
+    "fpr_macro_mean": 0.052565,
+    "fpr_macro_std": 0.007567,
+    "inference_time_s_mean": 3.416547,
+    "inference_time_s_std": 0.538224,
+    "train_time_s_mean": 1158.96682,
+    "train_time_s_std": 295.974591
+  }
+}

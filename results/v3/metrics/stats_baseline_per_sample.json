@@ -1,0 +1,557 @@
+{
+  "adaboost": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2249,
+      "never_correct": 8,
+      "per_sample_accuracy_mean": 0.9958978899217944
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 0,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.25
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1336,
+      "never_correct": 23,
+      "per_sample_accuracy_mean": 0.9794339164237124
+    }
+  },
+  "autoencoder": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1364,
+      "never_correct": 5,
+      "per_sample_accuracy_mean": 0.9956268221574344
+    }
+  },
+  "bilstm": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1363,
+      "never_correct": 6,
+      "per_sample_accuracy_mean": 0.9948979591836735
+    }
+  },
+  "caos": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1362,
+      "never_correct": 6,
+      "per_sample_accuracy_mean": 0.9944120505344997
+    }
+  },
+  "cnn1d": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1365,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.9963556851311953
+    }
+  },
+  "cnn_lstm": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1363,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9959912536443148
+    }
+  },
+  "dt": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1368,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9975704567541301
+    }
+  },
+  "extratrees": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1367,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9973275024295432
+    }
+  },
+  "lgbm": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.10185185185185185
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1367,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.9974489795918368
+    }
+  },
+  "lr": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 0,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1350,
+      "never_correct": 20,
+      "per_sample_accuracy_mean": 0.9846938775510204
+    }
+  },
+  "mlp": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1363,
+      "never_correct": 5,
+      "per_sample_accuracy_mean": 0.9952623906705539
+    }
+  },
+  "nb": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 0,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 4,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1,
+      "never_correct": 1367,
+      "per_sample_accuracy_mean": 0.00206511175898931
+    }
+  },
+  "rf": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1367,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9973275024295432
+    }
+  },
+  "svm": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2258,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9995573262505534
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 0,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1344,
+      "never_correct": 24,
+      "per_sample_accuracy_mean": 0.9804421768707482
+    }
+  },
+  "xgboost": {
+    "Benign": {
+      "n_distinct_tested": 2259,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2259,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 33,
+      "tests_per_sample_mean": 2.4242424242424243,
+      "always_correct": 0,
+      "never_correct": 33,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.7777777777777777,
+      "always_correct": 1,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.13425925925925924
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1372,
+      "tests_per_sample_mean": 2.237609329446064,
+      "always_correct": 1367,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9973275024295432
+    }
+  }
+}

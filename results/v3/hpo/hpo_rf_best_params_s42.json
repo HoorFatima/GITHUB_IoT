@@ -1,0 +1,7 @@
+{
+  "n_estimators": 550,
+  "max_depth": 10,
+  "min_samples_split": 13,
+  "max_features": "log2",
+  "class_weight": "balanced"
+}

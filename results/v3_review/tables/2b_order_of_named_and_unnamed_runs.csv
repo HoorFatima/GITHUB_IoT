@@ -1,0 +1,5 @@
+architecture,period,named_runs,unnamed_runs,days_named,days_unnamed,days_in_common,label_switches_in_time_order,switches_expected_if_mixed_at_random
+mipsel,2025-06,1534,439,1,1,1,698,682.64166244
+mipsel,2025-09,15,883,2,2,2,30,29.49888641
+arm,2025-04,2047,500,4,4,4,797,803.69061641
+arm,2025-06,800,172,3,3,3,284,283.12757202

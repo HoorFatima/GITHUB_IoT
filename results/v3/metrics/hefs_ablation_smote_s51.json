@@ -1,0 +1,212 @@
+{
+  "HEFS-full": {
+    "xgboost": {
+      "f1_eval": 0.8273432455990373,
+      "f1_macro": 0.6618745964792299,
+      "darknexus_f1": 0.7909706546275395,
+      "gafgyt_f1": 0.5334881920247774,
+      "per_class_f1": {
+        "Benign": 0.9994821000841587,
+        "DarkNexus": 0.7909706546275395,
+        "Gafgyt": 0.5334881920247774,
+        "Generic": 0.0,
+        "Mirai": 0.9854320356596736
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    },
+    "rf": {
+      "f1_eval": 0.8064660126357281,
+      "f1_macro": 0.6451728101085825,
+      "darknexus_f1": 0.8197443807844865,
+      "gafgyt_f1": 0.4285492147410978,
+      "per_class_f1": {
+        "Benign": 0.9977381413984748,
+        "DarkNexus": 0.8197443807844865,
+        "Gafgyt": 0.4285492147410978,
+        "Generic": 0.0,
+        "Mirai": 0.9798323136188534
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    }
+  },
+  "Gini-only": {
+    "xgboost": {
+      "f1_eval": 0.90215179970067,
+      "f1_macro": 0.9215102465187199,
+      "darknexus_f1": 0.8878737541528239,
+      "gafgyt_f1": 0.7307692307692307,
+      "per_class_f1": {
+        "Benign": 0.9976954785939174,
+        "DarkNexus": 0.8878737541528239,
+        "Gafgyt": 0.7307692307692307,
+        "Generic": 0.9989440337909187,
+        "Mirai": 0.9922687352867083
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    },
+    "rf": {
+      "f1_eval": 0.8289019196944712,
+      "f1_macro": 0.663121535755577,
+      "darknexus_f1": 0.8071269487750556,
+      "gafgyt_f1": 0.5238547804599886,
+      "per_class_f1": {
+        "Benign": 0.9994815966822188,
+        "DarkNexus": 0.8071269487750556,
+        "Gafgyt": 0.5238547804599886,
+        "Generic": 0.0,
+        "Mirai": 0.9851443528606222
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    }
+  },
+  "Perm-only": {
+    "xgboost": {
+      "f1_eval": 0.7563374923068156,
+      "f1_macro": 0.7206797499430134,
+      "darknexus_f1": 0.4781649757388619,
+      "gafgyt_f1": 0.5664953751284687,
+      "per_class_f1": {
+        "Benign": 0.9982542350963404,
+        "DarkNexus": 0.4781649757388619,
+        "Gafgyt": 0.5664953751284687,
+        "Generic": 0.5780487804878048,
+        "Mirai": 0.982435383263591
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    },
+    "rf": {
+      "f1_eval": 0.7696952842142006,
+      "f1_macro": 0.6157562273713605,
+      "darknexus_f1": 0.5762892078681552,
+      "gafgyt_f1": 0.5253526496378192,
+      "per_class_f1": {
+        "Benign": 0.9942043917831155,
+        "DarkNexus": 0.5762892078681552,
+        "Gafgyt": 0.5253526496378192,
+        "Generic": 0.0,
+        "Mirai": 0.9829348875677126
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    }
+  },
+  "MI-only": {
+    "xgboost": {
+      "f1_eval": 0.7635065792888065,
+      "f1_macro": 0.6108052634310452,
+      "darknexus_f1": 0.5482781904118839,
+      "gafgyt_f1": 0.5334881920247774,
+      "per_class_f1": {
+        "Benign": 0.991745623895937,
+        "DarkNexus": 0.5482781904118839,
+        "Gafgyt": 0.5334881920247774,
+        "Generic": 0.0,
+        "Mirai": 0.9805143108226276
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    },
+    "rf": {
+      "f1_eval": 0.7534401631655967,
+      "f1_macro": 0.6027521305324773,
+      "darknexus_f1": 0.5613010842368641,
+      "gafgyt_f1": 0.47435456110154905,
+      "per_class_f1": {
+        "Benign": 0.9982542350963404,
+        "DarkNexus": 0.5613010842368641,
+        "Gafgyt": 0.47435456110154905,
+        "Generic": 0.0,
+        "Mirai": 0.9798507722276333
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    }
+  },
+  "No-selection": {
+    "xgboost": {
+      "f1_eval": 0.9501392198260195,
+      "f1_macro": 0.9601113758608155,
+      "darknexus_f1": 0.803395889186774,
+      "gafgyt_f1": 1.0,
+      "per_class_f1": {
+        "Benign": 0.9991910170533606,
+        "DarkNexus": 0.803395889186774,
+        "Gafgyt": 1.0,
+        "Generic": 1.0,
+        "Mirai": 0.9979699730639436
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    },
+    "rf": {
+      "f1_eval": 0.7618790525095895,
+      "f1_macro": 0.6095032420076716,
+      "darknexus_f1": 0.4626865671641791,
+      "gafgyt_f1": 0.5988700564971752,
+      "per_class_f1": {
+        "Benign": 1.0,
+        "DarkNexus": 0.4626865671641791,
+        "Gafgyt": 0.5988700564971752,
+        "Generic": 0.0,
+        "Mirai": 0.9859595863770041
+      },
+      "support": {
+        "Benign": 15439,
+        "DarkNexus": 1339,
+        "Gafgyt": 3224,
+        "Generic": 474,
+        "Mirai": 114323
+      }
+    }
+  }
+}

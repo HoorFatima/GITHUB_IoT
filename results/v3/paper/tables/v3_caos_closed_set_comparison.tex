@@ -1,0 +1,11 @@
+% Body of results/caos_v3/tables/closed_set_comparison.tex; copied by src/figures/make_v3.py -- do not edit by hand.
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Condition} & \textbf{RF} & \textbf{XGBoost} & \textbf{LightGBM} & \textbf{Plain MLP} & \textbf{CAOS-IDS} \\
+\midrule
+MIPSEL (same-arch) & 0.513 \textpm{} 0.047 & \textbf{0.636 \textpm{} 0.079} & 0.597 \textpm{} 0.078 & -- & 0.534 \textpm{} 0.087 \\
+x86 (unseen) & \textbf{0.403 \textpm{} 0.012} & 0.397 \textpm{} 0.005 & 0.400 \textpm{} 0.009 & 0.304 \textpm{} 0.066 & 0.324 \textpm{} 0.062 \\
+MIPS (unseen) & 0.557 \textpm{} 0.012 & \textbf{0.603 \textpm{} 0.018} & 0.566 \textpm{} 0.019 & 0.389 \textpm{} 0.024 & 0.381 \textpm{} 0.033 \\
+ARM (unseen, DarkNexus-out) & 0.147 \textpm{} 0.000 & \textbf{0.147 \textpm{} 0.000} & 0.145 \textpm{} 0.009 & 0.036 \textpm{} 0.045 & 0.087 \textpm{} 0.066 \\
+\bottomrule
+\end{tabular}

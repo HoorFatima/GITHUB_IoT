@@ -1,0 +1,36 @@
+% Body of results/caos_v3/tables/open_set_comparison.tex; copied by src/figures/make_v3.py -- do not edit by hand.
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Fold} & \textbf{Model} & \textbf{n} & \textbf{AUROC} & \textbf{AUPR} & \textbf{FPR@95} & \textbf{OSCR} & \textbf{UDR} & \textbf{Known-F1} \\
+\midrule
+MIPSEL, DarkNexus & CAOS-IDS & 39 & 0.79\textpm{}0.02 & 0.12\textpm{}0.03 & 0.87\textpm{}0.06 & 0.79\textpm{}0.02 & 0.10\textpm{}0.08 & 0.62\textpm{}0.10 \\
+ & RF & 39 & 0.64\textpm{}0.05 & 0.07\textpm{}0.01 & 0.91\textpm{}0.03 & 0.64\textpm{}0.05 & 0.01\textpm{}0.01 & 0.56\textpm{}0.05 \\
+ & XGBoost & 39 & 0.36\textpm{}0.03 & 0.04\textpm{}0.00 & 0.92\textpm{}0.02 & 0.36\textpm{}0.03 & 0.05\textpm{}0.04 & 0.74\textpm{}0.13 \\
+ & LightGBM & 39 & 0.32\textpm{}0.03 & 0.04\textpm{}0.00 & 0.94\textpm{}0.03 & 0.32\textpm{}0.03 & 0.03\textpm{}0.03 & 0.62\textpm{}0.10 \\
+ & Plain MLP & 39 & 0.79\textpm{}0.03 & 0.12\textpm{}0.02 & 0.88\textpm{}0.06 & 0.79\textpm{}0.03 & 0.07\textpm{}0.05 & 0.62\textpm{}0.08 \\
+\midrule
+MIPSEL, Gafgyt & CAOS-IDS & 21 & 0.87\textpm{}0.02 & 0.11\textpm{}0.03 & 0.78\textpm{}0.16 & 0.86\textpm{}0.02 & 0.07\textpm{}0.04 & 0.64\textpm{}0.12 \\
+ & RF & 21 & 0.83\textpm{}0.02 & 0.11\textpm{}0.02 & 0.66\textpm{}0.09 & 0.83\textpm{}0.03 & 0.14\textpm{}0.11 & 0.61\textpm{}0.05 \\
+ & XGBoost & 21 & 0.49\textpm{}0.07 & 0.05\textpm{}0.01 & 0.82\textpm{}0.08 & 0.48\textpm{}0.07 & 0.13\textpm{}0.09 & 0.72\textpm{}0.10 \\
+ & LightGBM & 21 & 0.41\textpm{}0.05 & 0.04\textpm{}0.01 & 0.86\textpm{}0.07 & 0.41\textpm{}0.05 & 0.10\textpm{}0.07 & 0.70\textpm{}0.07 \\
+ & Plain MLP & 21 & 0.82\textpm{}0.05 & 0.09\textpm{}0.03 & 0.87\textpm{}0.09 & 0.81\textpm{}0.05 & 0.07\textpm{}0.05 & 0.63\textpm{}0.12 \\
+\midrule
+MIPSEL, Generic (n\textless{}50) & CAOS-IDS & 4 & 0.76\textpm{}0.05 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.75\textpm{}0.05 & 0.00\textpm{}0.00 & 0.60\textpm{}0.04 \\
+ & RF & 4 & 0.80\textpm{}0.07 & 0.02\textpm{}0.00 & 0.95\textpm{}0.11 & 0.79\textpm{}0.08 & 0.03\textpm{}0.08 & 0.67\textpm{}0.06 \\
+ & XGBoost & 4 & 0.34\textpm{}0.12 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.34\textpm{}0.12 & 0.00\textpm{}0.00 & 0.78\textpm{}0.09 \\
+ & LightGBM & 4 & 0.32\textpm{}0.11 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.32\textpm{}0.11 & 0.00\textpm{}0.00 & 0.74\textpm{}0.09 \\
+ & Plain MLP & 4 & 0.71\textpm{}0.05 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.70\textpm{}0.05 & 0.00\textpm{}0.00 & 0.59\textpm{}0.04 \\
+\midrule
+$\to$ARM Tsunami (n\textless{}50) & CAOS-IDS & 3 & 0.35\textpm{}0.23 & 0.01\textpm{}0.01 & 0.87\textpm{}0.17 & 0.22\textpm{}0.14 & 0.30\textpm{}0.48 & 0.14\textpm{}0.06 \\
+ & RF & 3 & 0.76\textpm{}0.08 & 0.00\textpm{}0.00 & 0.97\textpm{}0.11 & 0.40\textpm{}0.03 & 1.00\textpm{}0.00 & 0.15\textpm{}0.00 \\
+ & XGBoost & 3 & 0.54\textpm{}0.29 & 0.00\textpm{}0.00 & 0.93\textpm{}0.14 & 0.32\textpm{}0.13 & 0.53\textpm{}0.50 & 0.15\textpm{}0.00 \\
+ & LightGBM & 3 & 0.49\textpm{}0.21 & 0.00\textpm{}0.00 & 1.00\textpm{}0.00 & 0.31\textpm{}0.10 & 0.37\textpm{}0.48 & 0.15\textpm{}0.00 \\
+ & Plain MLP & 3 & 0.52\textpm{}0.23 & 0.02\textpm{}0.04 & 0.87\textpm{}0.17 & 0.29\textpm{}0.09 & 0.63\textpm{}0.43 & 0.15\textpm{}0.02 \\
+\midrule
+$\to$ARM DarkNexus & CAOS-IDS & 88 & 0.50\textpm{}0.09 & 0.03\textpm{}0.03 & 0.94\textpm{}0.05 & 0.18\textpm{}0.15 & 0.54\textpm{}0.40 & 0.09\textpm{}0.07 \\
+ & RF & 88 & 0.53\textpm{}0.08 & 0.02\textpm{}0.00 & 0.92\textpm{}0.04 & 0.27\textpm{}0.02 & 1.00\textpm{}0.00 & 0.15\textpm{}0.00 \\
+ & XGBoost & 88 & 0.41\textpm{}0.04 & 0.02\textpm{}0.00 & 0.98\textpm{}0.02 & 0.29\textpm{}0.02 & 0.80\textpm{}0.32 & 0.15\textpm{}0.00 \\
+ & LightGBM & 88 & 0.46\textpm{}0.02 & 0.02\textpm{}0.00 & 0.97\textpm{}0.03 & 0.24\textpm{}0.02 & 0.99\textpm{}0.02 & 0.15\textpm{}0.01 \\
+ & Plain MLP & 88 & 0.43\textpm{}0.09 & 0.02\textpm{}0.01 & 0.96\textpm{}0.04 & 0.03\textpm{}0.09 & 0.20\textpm{}0.38 & 0.04\textpm{}0.04 \\
+\bottomrule
+\end{tabular}

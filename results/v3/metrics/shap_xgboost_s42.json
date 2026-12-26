@@ -1,0 +1,278 @@
+{
+  "seed": 42,
+  "model": "xgboost",
+  "n_explained": 2000,
+  "f1_eval_of_explained_model": 0.7864943991391884,
+  "f1_macro": 0.8291955193113507,
+  "features_by_mean_abs_shap": [
+    {
+      "feature": "sar_network.net-etcp.retrseg",
+      "mean_abs_shap": 1.1103746891021729,
+      "per_class": {
+        "Agent": 0.011714928783476353,
+        "Benign": 1.1542593240737915,
+        "DarkNexus": 1.9273430109024048,
+        "Gafgyt": 3.8646318912506104,
+        "Generic": 0.0,
+        "Mirai": 0.801450252532959,
+        "Rudedevil": 0.013223212212324142
+      }
+    },
+    {
+      "feature": "sar_serial[0].xmtin",
+      "mean_abs_shap": 0.7205356955528259,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.0828474685549736,
+        "DarkNexus": 1.1197618246078491,
+        "Gafgyt": 3.019134044647217,
+        "Generic": 0.0,
+        "Mirai": 0.7110643982887268,
+        "Rudedevil": 0.11094195395708084
+      }
+    },
+    {
+      "feature": "sar_memory.commit",
+      "mean_abs_shap": 0.6460673213005066,
+      "per_class": {
+        "Agent": 0.00984578114002943,
+        "Benign": 0.007950875908136368,
+        "DarkNexus": 0.09723549336194992,
+        "Gafgyt": 0.22170720994472504,
+        "Generic": 3.7470312118530273,
+        "Mirai": 0.43870076537132263,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-dev[3].rxmcst",
+      "mean_abs_shap": 0.5538583397865295,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 2.4225549697875977,
+        "DarkNexus": 0.07008650153875351,
+        "Gafgyt": 0.099661685526371,
+        "Generic": 0.14881840348243713,
+        "Mirai": 1.1358870267868042,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_disk[0].avgqu-sz",
+      "mean_abs_shap": 0.5141357779502869,
+      "per_class": {
+        "Agent": 0.09920397400856018,
+        "Benign": 1.5141457319259644,
+        "DarkNexus": 1.3395638465881348,
+        "Gafgyt": 0.17110684514045715,
+        "Generic": 0.06217989698052406,
+        "Mirai": 0.41275015473365784,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_memory.active",
+      "mean_abs_shap": 0.4889352023601532,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.0004898789338767529,
+        "DarkNexus": 1.0078600645065308,
+        "Gafgyt": 0.05703575536608696,
+        "Generic": 1.2697888612747192,
+        "Mirai": 1.0584622621536255,
+        "Rudedevil": 0.02890976332128048
+      }
+    },
+    {
+      "feature": "sar_memory.cached",
+      "mean_abs_shap": 0.4839915335178375,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.000803469039965421,
+        "DarkNexus": 0.12814928591251373,
+        "Gafgyt": 0.6341928243637085,
+        "Generic": 1.9958332777023315,
+        "Mirai": 0.5752636790275574,
+        "Rudedevil": 0.05369815602898598
+      }
+    },
+    {
+      "feature": "sar_disk[0].await",
+      "mean_abs_shap": 0.42400169372558594,
+      "per_class": {
+        "Agent": 0.03906930610537529,
+        "Benign": 2.6532959938049316,
+        "DarkNexus": 0.10060404241085052,
+        "Gafgyt": 0.01184880081564188,
+        "Generic": 0.05227505415678024,
+        "Mirai": 0.11091864109039307,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-edev[1].rxdrop",
+      "mean_abs_shap": 0.3112982213497162,
+      "per_class": {
+        "Agent": 0.11383742839097977,
+        "Benign": 0.251009076833725,
+        "DarkNexus": 0.5627945065498352,
+        "Gafgyt": 0.17232216894626617,
+        "Generic": 0.7548303008079529,
+        "Mirai": 0.31260132789611816,
+        "Rudedevil": 0.01169265154749155
+      }
+    },
+    {
+      "feature": "sar_paging.fault",
+      "mean_abs_shap": 0.3097347915172577,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.16154347360134125,
+        "DarkNexus": 0.7910155057907104,
+        "Gafgyt": 0.5873959064483643,
+        "Generic": 0.0844908282160759,
+        "Mirai": 0.5143337845802307,
+        "Rudedevil": 0.029364144429564476
+      }
+    },
+    {
+      "feature": "sar_process-and-context-switch.cswch",
+      "mean_abs_shap": 0.2007485181093216,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.05414411053061485,
+        "DarkNexus": 0.7203615307807922,
+        "Gafgyt": 0.13820993900299072,
+        "Generic": 0.0,
+        "Mirai": 0.39341357350349426,
+        "Rudedevil": 0.0991104319691658
+      }
+    },
+    {
+      "feature": "sar_network.net-udp.odgm",
+      "mean_abs_shap": 0.17015080153942108,
+      "per_class": {
+        "Agent": 0.05011065676808357,
+        "Benign": 0.00812968797981739,
+        "DarkNexus": 0.546605110168457,
+        "Gafgyt": 0.02522445283830166,
+        "Generic": 0.0,
+        "Mirai": 0.2999396324157715,
+        "Rudedevil": 0.2610461115837097
+      }
+    },
+    {
+      "feature": "sar_queue.ldavg-5",
+      "mean_abs_shap": 0.13755181431770325,
+      "per_class": {
+        "Agent": 0.0,
+        "Benign": 0.0009366058511659503,
+        "DarkNexus": 0.339159220457077,
+        "Gafgyt": 0.2667635679244995,
+        "Generic": 0.005900222808122635,
+        "Mirai": 0.10564037412405014,
+        "Rudedevil": 0.24446280300617218
+      }
+    },
+    {
+      "feature": "sar_network.net-ip6.irec6",
+      "mean_abs_shap": 0.12505564093589783,
+      "per_class": {
+        "Agent": 0.020993875339627266,
+        "Benign": 0.0002226141223218292,
+        "DarkNexus": 0.429144024848938,
+        "Gafgyt": 0.31152576208114624,
+        "Generic": 0.035497114062309265,
+        "Mirai": 0.07800615578889847,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-sock.udpsck",
+      "mean_abs_shap": 0.12133880704641342,
+      "per_class": {
+        "Agent": 0.010952210053801537,
+        "Benign": 0.16389307379722595,
+        "DarkNexus": 0.09003673493862152,
+        "Gafgyt": 0.13413701951503754,
+        "Generic": 0.23582324385643005,
+        "Mirai": 0.2145293802022934,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-udp.idgm",
+      "mean_abs_shap": 0.10780215263366699,
+      "per_class": {
+        "Agent": 0.03531160578131676,
+        "Benign": 0.04038820043206215,
+        "DarkNexus": 0.22145149111747742,
+        "Gafgyt": 0.2664981186389923,
+        "Generic": 0.0,
+        "Mirai": 0.1909656673669815,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-ip6.orq6",
+      "mean_abs_shap": 0.10716067254543304,
+      "per_class": {
+        "Agent": 0.01171154249459505,
+        "Benign": 0.0,
+        "DarkNexus": 0.4108138382434845,
+        "Gafgyt": 0.0819963812828064,
+        "Generic": 0.0,
+        "Mirai": 0.1893450766801834,
+        "Rudedevil": 0.056257884949445724
+      }
+    },
+    {
+      "feature": "sar_network.net-dev[1].ifutil-percent",
+      "mean_abs_shap": 0.10452581942081451,
+      "per_class": {
+        "Agent": 0.010442880913615227,
+        "Benign": 0.30713021755218506,
+        "DarkNexus": 0.18676292896270752,
+        "Gafgyt": 0.09871537983417511,
+        "Generic": 0.04676653444766998,
+        "Mirai": 0.08186285942792892,
+        "Rudedevil": 0.0
+      }
+    },
+    {
+      "feature": "sar_network.net-sock.tcp-tw",
+      "mean_abs_shap": 0.05885213240981102,
+      "per_class": {
+        "Agent": 0.011083638295531273,
+        "Benign": 0.0,
+        "DarkNexus": 0.062113068997859955,
+        "Gafgyt": 0.09085331112146378,
+        "Generic": 0.030736587941646576,
+        "Mirai": 0.20408229529857635,
+        "Rudedevil": 0.013095997273921967
+      }
+    },
+    {
+      "feature": "sar_network.softnet[0].squeezd",
+      "mean_abs_shap": 0.02595912478864193,
+      "per_class": {
+        "Agent": 0.023799018934369087,
+        "Benign": 0.0034669730812311172,
+        "DarkNexus": 0.06785455346107483,
+        "Gafgyt": 0.023199422284960747,
+        "Generic": 0.0,
+        "Mirai": 0.06339390575885773,
+        "Rudedevil": 0.0
+      }
+    }
+  ],
+  "class_order": [
+    "Agent",
+    "Benign",
+    "DarkNexus",
+    "Gafgyt",
+    "Generic",
+    "Mirai",
+    "Rudedevil"
+  ]
+}

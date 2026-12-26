@@ -1,0 +1,36 @@
+{
+  "svm": {
+    "experiment": "fusion_smart",
+    "model": "svm",
+    "n_runs": 3,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "accuracy_mean": 0.706372,
+    "accuracy_std": 0.012112,
+    "f1_macro_mean": 0.454361,
+    "f1_macro_std": 0.064621,
+    "f1_eval_mean": 0.532264,
+    "f1_eval_std": 0.031137,
+    "f1_weighted_mean": 0.79617,
+    "f1_weighted_std": 0.010485,
+    "precision_macro_mean": 0.456623,
+    "precision_macro_std": 0.043012,
+    "precision_weighted_mean": 0.942582,
+    "precision_weighted_std": 0.008537,
+    "recall_macro_mean": 0.59461,
+    "recall_macro_std": 0.160056,
+    "recall_weighted_mean": 0.706372,
+    "recall_weighted_std": 0.012112,
+    "roc_auc_macro_mean": 0.904034,
+    "roc_auc_macro_std": 0.028541,
+    "fpr_macro_mean": 0.058968,
+    "fpr_macro_std": 0.006555,
+    "inference_time_s_mean": 0.008318,
+    "inference_time_s_std": 0.00057,
+    "train_time_s_mean": 29.905133,
+    "train_time_s_std": 20.791746
+  }
+}

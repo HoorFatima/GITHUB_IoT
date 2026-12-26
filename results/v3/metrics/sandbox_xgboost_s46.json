@@ -1,0 +1,404 @@
+{
+  "seed": 46,
+  "model": "xgboost",
+  "september_mirai_hashes": 14,
+  "tasks": {
+    "all": {
+      "class_names": [
+        "Agent",
+        "Benign",
+        "DarkNexus",
+        "Gafgyt",
+        "Generic",
+        "Mirai",
+        "Rudedevil"
+      ],
+      "n_features": 133,
+      "conditions": {
+        "full": {
+          "f1_eval": 0.7826719145764078,
+          "f1_macro": 0.8237436252411046,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.2883460152182619,
+            "Gafgyt": 0.8538273615635179,
+            "Generic": 0.9880304678998912,
+            "Mirai": 0.9885142815238515
+          },
+          "family_macro_f1": 0.7102292194352104,
+          "hash": {
+            "f1_eval": 0.8655980843480844,
+            "f1_macro": 0.8924784674784675,
+            "per_class_f1": {
+              "Benign": 1.0,
+              "DarkNexus": 0.6153846153846154,
+              "Gafgyt": 0.8571428571428571,
+              "Generic": 1.0,
+              "Mirai": 0.9898648648648649
+            },
+            "family_macro_f1": 0.8207974457974458,
+            "n_hashes": 782
+          },
+          "n_features": 133,
+          "train_s": 64.5,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 0.5,
+            "flow_recall_mirai": 0.5555970149253732,
+            "hash_pred_counts": {
+              "Agent": 2,
+              "Benign": 5,
+              "Mirai": 7
+            }
+          }
+        },
+        "no_hoststate": {
+          "f1_eval": 0.8234050798348818,
+          "f1_macro": 0.6587240638679054,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.5725709716113555,
+            "Gafgyt": 0.7334083239595051,
+            "Generic": 0.0,
+            "Mirai": 0.9876410237686662
+          },
+          "family_macro_f1": 0.7645401064465088,
+          "hash": {
+            "f1_eval": 0.8564491064491064,
+            "f1_macro": 0.6851592851592851,
+            "per_class_f1": {
+              "Benign": 1.0,
+              "DarkNexus": 0.7692307692307693,
+              "Gafgyt": 0.6666666666666666,
+              "Generic": 0.0,
+              "Mirai": 0.98989898989899
+            },
+            "family_macro_f1": 0.8085988085988086,
+            "n_hashes": 782
+          },
+          "n_features": 109,
+          "train_s": 57.7,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 0.42857142857142855,
+            "flow_recall_mirai": 0.47686567164179106,
+            "hash_pred_counts": {
+              "Agent": 2,
+              "Benign": 6,
+              "Mirai": 6
+            }
+          }
+        },
+        "behaviour": {
+          "f1_eval": 0.8048441439823355,
+          "f1_macro": 0.6438753151858684,
+          "per_class_f1": {
+            "Benign": 0.993540134314039,
+            "DarkNexus": 0.5927075252133437,
+            "Gafgyt": 0.647609896709104,
+            "Generic": 0.0,
+            "Mirai": 0.9855190196928554
+          },
+          "family_macro_f1": 0.7419454805384343,
+          "hash": {
+            "f1_eval": 0.8781557159908895,
+            "f1_macro": 0.7025245727927116,
+            "per_class_f1": {
+              "Benign": 0.9989484752891693,
+              "DarkNexus": 0.8571428571428571,
+              "Gafgyt": 0.6666666666666666,
+              "Generic": 0.0,
+              "Mirai": 0.9898648648648649
+            },
+            "family_macro_f1": 0.8378914628914629,
+            "n_hashes": 782
+          },
+          "n_features": 95,
+          "train_s": 40.1,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 1.0,
+            "flow_recall_mirai": 0.9324626865671641,
+            "hash_pred_counts": {
+              "Mirai": 14
+            }
+          }
+        },
+        "pcap": {
+          "f1_eval": 0.5136299875062227,
+          "f1_macro": 0.4632168579612438,
+          "per_class_f1": {
+            "Benign": 0.9674235562357497,
+            "DarkNexus": 0.04105726030016251,
+            "Gafgyt": 0.31727970362529767,
+            "Generic": 0.26156433978132887,
+            "Mirai": 0.7287594298636806
+          },
+          "family_macro_f1": 0.36236546459638025,
+          "hash": {
+            "f1_eval": 0.5251016568234312,
+            "f1_macro": 0.520081325458745,
+            "per_class_f1": {
+              "Benign": 0.9989484752891693,
+              "DarkNexus": 0.05970149253731343,
+              "Gafgyt": 0.3333333333333333,
+              "Generic": 0.5,
+              "Mirai": 0.7084233261339092
+            },
+            "family_macro_f1": 0.36715271733485205,
+            "n_hashes": 782
+          },
+          "n_features": 28,
+          "train_s": 38.1,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 0.35714285714285715,
+            "flow_recall_mirai": 0.29701492537313434,
+            "hash_pred_counts": {
+              "Benign": 1,
+              "DarkNexus": 7,
+              "Gafgyt": 1,
+              "Mirai": 5
+            }
+          }
+        },
+        "sar": {
+          "f1_eval": 0.7520821192046353,
+          "f1_macro": 0.8016656953637081,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.28846153846153844,
+            "Gafgyt": 0.7334083239595051,
+            "Generic": 1.0,
+            "Mirai": 0.9864586143974975
+          },
+          "family_macro_f1": 0.6694428256061804,
+          "hash": {
+            "f1_eval": 0.817561724391404,
+            "f1_macro": 0.8540493795131232,
+            "per_class_f1": {
+              "Benign": 1.0,
+              "DarkNexus": 0.6153846153846154,
+              "Gafgyt": 0.6666666666666666,
+              "Generic": 1.0,
+              "Mirai": 0.9881956155143339
+            },
+            "family_macro_f1": 0.7567489658552052,
+            "n_hashes": 782
+          },
+          "n_features": 105,
+          "train_s": 57.5,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 0.5,
+            "flow_recall_mirai": 0.5462686567164179,
+            "hash_pred_counts": {
+              "Agent": 2,
+              "Benign": 5,
+              "Mirai": 7
+            }
+          }
+        },
+        "sar_network": {
+          "f1_eval": 0.6968163090931261,
+          "f1_macro": 0.5574530472745008,
+          "per_class_f1": {
+            "Benign": 0.993540134314039,
+            "DarkNexus": 0.07650862068965517,
+            "Gafgyt": 0.7334083239595051,
+            "Generic": 0.0,
+            "Mirai": 0.9838081574093052
+          },
+          "family_macro_f1": 0.5979083673528218,
+          "hash": {
+            "f1_eval": 0.7173529758853856,
+            "f1_macro": 0.5738823807083084,
+            "per_class_f1": {
+              "Benign": 0.9989484752891693,
+              "DarkNexus": 0.2222222222222222,
+              "Gafgyt": 0.6666666666666666,
+              "Generic": 0.0,
+              "Mirai": 0.981574539363484
+            },
+            "family_macro_f1": 0.6234878094174576,
+            "n_hashes": 782
+          },
+          "n_features": 60,
+          "train_s": 39.4,
+          "september_mirai": {
+            "n_hashes": 14,
+            "hash_recall_mirai": 0.8571428571428571,
+            "flow_recall_mirai": 0.892910447761194,
+            "hash_pred_counts": {
+              "Agent": 1,
+              "Benign": 1,
+              "Mirai": 12
+            }
+          }
+        }
+      }
+    },
+    "sameday": {
+      "class_names": [
+        "DarkNexus",
+        "Gafgyt",
+        "Generic",
+        "Mirai",
+        "Rudedevil"
+      ],
+      "n_features": 111,
+      "conditions": {
+        "full": {
+          "f1_eval": null,
+          "f1_macro": 0.5790228437170859,
+          "per_class_f1": {
+            "DarkNexus": 0.41244444444444445,
+            "Gafgyt": 0.9170092888685853,
+            "Generic": 0.0,
+            "Mirai": 0.9866376415553136
+          },
+          "family_macro_f1": 0.7720304582894478,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.640323359073359,
+            "per_class_f1": {
+              "DarkNexus": 0.7142857142857143,
+              "Gafgyt": 0.8571428571428571,
+              "Generic": 0.0,
+              "Mirai": 0.9898648648648649
+            },
+            "family_macro_f1": 0.8537644787644787,
+            "n_hashes": 307
+          },
+          "n_features": 111,
+          "train_s": 39.2
+        },
+        "no_hoststate": {
+          "f1_eval": null,
+          "f1_macro": 0.5352971443665899,
+          "per_class_f1": {
+            "DarkNexus": 0.6453433678269049,
+            "Gafgyt": 0.5206258890469416,
+            "Generic": 0.0,
+            "Mirai": 0.975219320592513
+          },
+          "family_macro_f1": 0.7137295258221199,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.580927547029242,
+            "per_class_f1": {
+              "DarkNexus": 0.7692307692307693,
+              "Gafgyt": 0.5714285714285714,
+              "Generic": 0.0,
+              "Mirai": 0.9830508474576272
+            },
+            "family_macro_f1": 0.774570062705656,
+            "n_hashes": 307
+          },
+          "n_features": 88,
+          "train_s": 24.1
+        },
+        "behaviour": {
+          "f1_eval": null,
+          "f1_macro": 0.5362760393493124,
+          "per_class_f1": {
+            "DarkNexus": 0.64576802507837,
+            "Gafgyt": 0.5206258890469416,
+            "Generic": 0.0,
+            "Mirai": 0.9787102432719383
+          },
+          "family_macro_f1": 0.7150347191324166,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.5817864567864568,
+            "per_class_f1": {
+              "DarkNexus": 0.7692307692307693,
+              "Gafgyt": 0.5714285714285714,
+              "Generic": 0.0,
+              "Mirai": 0.9864864864864865
+            },
+            "family_macro_f1": 0.7757152757152758,
+            "n_hashes": 307
+          },
+          "n_features": 74,
+          "train_s": 28.0
+        },
+        "pcap": {
+          "f1_eval": null,
+          "f1_macro": 0.3623932895984764,
+          "per_class_f1": {
+            "DarkNexus": 0.0617940035098994,
+            "Gafgyt": 0.47997566663287033,
+            "Generic": 0.16504178272980502,
+            "Mirai": 0.7427617055213306
+          },
+          "family_macro_f1": 0.4281771252213668,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.42471112578408715,
+            "per_class_f1": {
+              "DarkNexus": 0.1076923076923077,
+              "Gafgyt": 0.46153846153846156,
+              "Generic": 0.4,
+              "Mirai": 0.7296137339055794
+            },
+            "family_macro_f1": 0.43294816771211614,
+            "n_hashes": 307
+          },
+          "n_features": 26,
+          "train_s": 21.3
+        },
+        "sar": {
+          "f1_eval": null,
+          "f1_macro": 0.5554547313263116,
+          "per_class_f1": {
+            "DarkNexus": 0.2798814619690484,
+            "Gafgyt": 0.9551149881046789,
+            "Generic": 0.0,
+            "Mirai": 0.9868224752315189
+          },
+          "family_macro_f1": 0.7406063084350821,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.585918710918711,
+            "per_class_f1": {
+              "DarkNexus": 0.5,
+              "Gafgyt": 0.8571428571428571,
+              "Generic": 0.0,
+              "Mirai": 0.9865319865319865
+            },
+            "family_macro_f1": 0.7812249478916146,
+            "n_hashes": 307
+          },
+          "n_features": 85,
+          "train_s": 31.7
+        },
+        "sar_network": {
+          "f1_eval": null,
+          "f1_macro": 0.5291601658742477,
+          "per_class_f1": {
+            "DarkNexus": 0.7474125874125874,
+            "Gafgyt": 0.3959967541249662,
+            "Generic": 0.0,
+            "Mirai": 0.9732313219594374
+          },
+          "family_macro_f1": 0.7055468878323303,
+          "hash": {
+            "f1_eval": null,
+            "f1_macro": 0.5239024981809363,
+            "per_class_f1": {
+              "DarkNexus": 0.7142857142857143,
+              "Gafgyt": 0.4,
+              "Generic": 0.0,
+              "Mirai": 0.9813242784380306
+            },
+            "family_macro_f1": 0.6985366642412484,
+            "n_hashes": 307
+          },
+          "n_features": 43,
+          "train_s": 22.0
+        }
+      }
+    }
+  }
+}

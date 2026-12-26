@@ -1,0 +1,17 @@
+architecture,label,runs,different_profiles,runs_sharing_a_profile,largest_identical_group
+mipsel,all runs,3924,3814,134,37
+mipsel,Agent,1,1,0,1
+mipsel,Benign,2375,2375,0,1
+mipsel,DarkNexus,39,27,15,8
+mipsel,Gafgyt,21,21,0,1
+mipsel,Generic,4,4,0,1
+mipsel,Mirai,1483,1385,119,37
+mipsel,Rudedevil,1,1,0,1
+arm,all runs,4792,1495,3336,1662
+arm,Agent,1,1,1,1
+arm,Benign,1945,147,1801,1662
+arm,DarkNexus,88,24,66,49
+arm,Gafgyt,5,5,1,1
+arm,Generic,29,29,1,1
+arm,Mirai,2721,1290,1466,545
+arm,Tsunami,3,3,0,1

@@ -1,0 +1,533 @@
+[
+  {
+    "experiment": "A_sar_contribution",
+    "conditions": {
+      "A1_PCAP_only": {
+        "xgboost": {
+          "f1_eval": 0.5942063928742549,
+          "f1_macro": 0.48760220798965237,
+          "per_class_f1": {
+            "Benign": 0.9642759914092985,
+            "DarkNexus": 0.0,
+            "Gafgyt": 0.4382499538489939,
+            "Generic": 0.06118546845124283,
+            "Mirai": 0.9742996262387271
+          },
+          "support": {
+            "Benign": 16137,
+            "DarkNexus": 1368,
+            "Gafgyt": 4117,
+            "Generic": 474,
+            "Mirai": 114741
+          },
+          "darknexus_f1": 0.0,
+          "gafgyt_f1": 0.4382499538489939,
+          "mirai_f1": 0.9742996262387271,
+          "benign_f1": 0.9642759914092985,
+          "train_time_s": 6.01,
+          "n_features": 28
+        },
+        "rf": {
+          "f1_eval": 0.6007704311061098,
+          "f1_macro": 0.49969529225330894,
+          "per_class_f1": {
+            "Benign": 0.9614435063549636,
+            "DarkNexus": 0.008905852417302799,
+            "Gafgyt": 0.461869618696187,
+            "Generic": 0.09539473684210527,
+            "Mirai": 0.9708627469559862
+          },
+          "support": {
+            "Benign": 16137,
+            "DarkNexus": 1368,
+            "Gafgyt": 4117,
+            "Generic": 474,
+            "Mirai": 114741
+          },
+          "darknexus_f1": 0.008905852417302799,
+          "gafgyt_f1": 0.461869618696187,
+          "mirai_f1": 0.9708627469559862,
+          "benign_f1": 0.9614435063549636,
+          "train_time_s": 37.74,
+          "n_features": 28
+        },
+        "lgbm": {
+          "f1_eval": 0.5794936606689145,
+          "f1_macro": 0.4960171717019553,
+          "per_class_f1": {
+            "Benign": 0.9483193019111411,
+            "DarkNexus": 0.005790387955993051,
+            "Gafgyt": 0.3970397779833488,
+            "Generic": 0.16211121583411875,
+            "Mirai": 0.9668251748251748
+          },
+          "support": {
+            "Benign": 16137,
+            "DarkNexus": 1368,
+            "Gafgyt": 4117,
+            "Generic": 474,
+            "Mirai": 114741
+          },
+          "darknexus_f1": 0.005790387955993051,
+          "gafgyt_f1": 0.3970397779833488,
+          "mirai_f1": 0.9668251748251748,
+          "benign_f1": 0.9483193019111411,
+          "train_time_s": 12.81,
+          "n_features": 28
+        }
+      },
+      "A2_PCAP_SAR": {
+        "xgboost": {
+          "f1_eval": 0.5361857082253323,
+          "f1_macro": 0.4289485665802658,
+          "per_class_f1": {
+            "Benign": 0.991349593495935,
+            "DarkNexus": 0.1767328739359546,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9766603654694392
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.1767328739359546,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9766603654694392,
+          "benign_f1": 0.991349593495935,
+          "train_time_s": 11.95,
+          "n_features": 131
+        },
+        "rf": {
+          "f1_eval": 0.7575120563782711,
+          "f1_macro": 0.6060096451026169,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.28402366863905326,
+            "Gafgyt": 0.7597417056334892,
+            "Generic": 0.0,
+            "Mirai": 0.9862828512405423
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.28402366863905326,
+          "gafgyt_f1": 0.7597417056334892,
+          "mirai_f1": 0.9862828512405423,
+          "benign_f1": 1.0,
+          "train_time_s": 32.17,
+          "n_features": 131
+        },
+        "lgbm": {
+          "f1_eval": 0.6459726774704172,
+          "f1_macro": 0.5167781419763338,
+          "per_class_f1": {
+            "Benign": 0.9924792446687286,
+            "DarkNexus": 0.6157517899761337,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9756596752368065
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.6157517899761337,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9756596752368065,
+          "benign_f1": 0.9924792446687286,
+          "train_time_s": 38.03,
+          "n_features": 131
+        }
+      }
+    }
+  },
+  {
+    "experiment": "B_smote_contribution",
+    "conditions": {
+      "B1_no_SMOTE": {
+        "xgboost": {
+          "f1_eval": 0.5361857082253323,
+          "f1_macro": 0.4289485665802658,
+          "per_class_f1": {
+            "Benign": 0.991349593495935,
+            "DarkNexus": 0.1767328739359546,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9766603654694392
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.1767328739359546,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9766603654694392,
+          "benign_f1": 0.991349593495935,
+          "train_time_s": 11.88,
+          "n_features": 131
+        },
+        "rf": {
+          "f1_eval": 0.7575120563782711,
+          "f1_macro": 0.6060096451026169,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.28402366863905326,
+            "Gafgyt": 0.7597417056334892,
+            "Generic": 0.0,
+            "Mirai": 0.9862828512405423
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.28402366863905326,
+          "gafgyt_f1": 0.7597417056334892,
+          "mirai_f1": 0.9862828512405423,
+          "benign_f1": 1.0,
+          "train_time_s": 52.24,
+          "n_features": 131
+        },
+        "lgbm": {
+          "f1_eval": 0.6459726774704172,
+          "f1_macro": 0.5167781419763338,
+          "per_class_f1": {
+            "Benign": 0.9924792446687286,
+            "DarkNexus": 0.6157517899761337,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9756596752368065
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.6157517899761337,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9756596752368065,
+          "benign_f1": 0.9924792446687286,
+          "train_time_s": 64.88,
+          "n_features": 131
+        }
+      },
+      "B2_SMOTE_ON": {
+        "xgboost": {
+          "f1_eval": 0.6211734547401233,
+          "f1_macro": 0.49693876379209867,
+          "per_class_f1": {
+            "Benign": 0.9908984527369653,
+            "DarkNexus": 0.5142648134601316,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9795305527633964
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5142648134601316,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9795305527633964,
+          "benign_f1": 0.9908984527369653,
+          "train_time_s": 62.33,
+          "n_features": 131
+        },
+        "rf": {
+          "f1_eval": 0.6291839474770073,
+          "f1_macro": 0.5033471579816059,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.5370205173951829,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9797152725128464
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5370205173951829,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9797152725128464,
+          "benign_f1": 1.0,
+          "train_time_s": 277.86,
+          "n_features": 131
+        },
+        "lgbm": {
+          "f1_eval": 0.6301111719553687,
+          "f1_macro": 0.504088937564295,
+          "per_class_f1": {
+            "Benign": 0.9837991350932679,
+            "DarkNexus": 0.5577264653641207,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9789190873640858
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5577264653641207,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9789190873640858,
+          "benign_f1": 0.9837991350932679,
+          "train_time_s": 247.09,
+          "n_features": 131
+        }
+      }
+    }
+  },
+  {
+    "experiment": "C_hefs_contribution",
+    "conditions": {
+      "C1_no_FS": {
+        "xgboost": {
+          "f1_eval": 0.6211734547401233,
+          "f1_macro": 0.49693876379209867,
+          "per_class_f1": {
+            "Benign": 0.9908984527369653,
+            "DarkNexus": 0.5142648134601316,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9795305527633964
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5142648134601316,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9795305527633964,
+          "benign_f1": 0.9908984527369653,
+          "train_time_s": 64.07,
+          "n_features": 131
+        },
+        "rf": {
+          "f1_eval": 0.6291839474770073,
+          "f1_macro": 0.5033471579816059,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.5370205173951829,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9797152725128464
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5370205173951829,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9797152725128464,
+          "benign_f1": 1.0,
+          "train_time_s": 295.98,
+          "n_features": 131
+        },
+        "lgbm": {
+          "f1_eval": 0.6301111719553687,
+          "f1_macro": 0.504088937564295,
+          "per_class_f1": {
+            "Benign": 0.9837991350932679,
+            "DarkNexus": 0.5577264653641207,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9789190873640858
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5577264653641207,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9789190873640858,
+          "benign_f1": 0.9837991350932679,
+          "train_time_s": 219.78,
+          "n_features": 131
+        }
+      },
+      "C2_HEFS20": {
+        "xgboost": {
+          "f1_eval": 0.6704383486969274,
+          "f1_macro": 0.536350678957542,
+          "per_class_f1": {
+            "Benign": 0.9851026013895621,
+            "DarkNexus": 0.4445147012330066,
+            "Gafgyt": 0.2739806394837196,
+            "Generic": 0.0,
+            "Mirai": 0.9781554526814213
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.4445147012330066,
+          "gafgyt_f1": 0.2739806394837196,
+          "mirai_f1": 0.9781554526814213,
+          "benign_f1": 0.9851026013895621,
+          "train_time_s": 22.86,
+          "n_features": 20,
+          "hefs_features": [
+            "sar_network.net-eicmp.oparmpb",
+            "sar_memory.commit",
+            "sar_network.net-udp.odgm",
+            "sar_network.net-edev[1].rxdrop",
+            "sar_network.net-dev[3].rxmcst",
+            "sar_network.net-sock.totsck",
+            "sar_disk[0].await",
+            "sar_network.net-sock.tcp-tw",
+            "sar_disk[0].avgrq-sz",
+            "sar_network.net-sock.udpsck",
+            "sar_serial[0].xmtin",
+            "sar_network.net-ip6.orq6",
+            "sar_cpu-load[0].sys",
+            "sar_network.net-ip6.imcpck6",
+            "sar_memory.buffers",
+            "sar_disk[0].avgqu-sz",
+            "sar_memory.anonpg",
+            "sar_paging.fault",
+            "sar_network.net-udp.idgm",
+            "sar_serial[0].rcvin"
+          ],
+          "n_sar_sel": 20,
+          "n_pcap_sel": 0
+        },
+        "rf": {
+          "f1_eval": 0.7961071121491072,
+          "f1_macro": 0.6368856897192858,
+          "per_class_f1": {
+            "Benign": 1.0,
+            "DarkNexus": 0.7597680867154021,
+            "Gafgyt": 0.43967117475470696,
+            "Generic": 0.0,
+            "Mirai": 0.9849891871263198
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.7597680867154021,
+          "gafgyt_f1": 0.43967117475470696,
+          "mirai_f1": 0.9849891871263198,
+          "benign_f1": 1.0,
+          "train_time_s": 64.87,
+          "n_features": 20,
+          "hefs_features": [
+            "sar_network.net-eicmp.oparmpb",
+            "sar_memory.commit",
+            "sar_network.net-udp.odgm",
+            "sar_network.net-edev[1].rxdrop",
+            "sar_network.net-dev[3].rxmcst",
+            "sar_network.net-sock.totsck",
+            "sar_disk[0].await",
+            "sar_network.net-sock.tcp-tw",
+            "sar_disk[0].avgrq-sz",
+            "sar_network.net-sock.udpsck",
+            "sar_serial[0].xmtin",
+            "sar_network.net-ip6.orq6",
+            "sar_cpu-load[0].sys",
+            "sar_network.net-ip6.imcpck6",
+            "sar_memory.buffers",
+            "sar_disk[0].avgqu-sz",
+            "sar_memory.anonpg",
+            "sar_paging.fault",
+            "sar_network.net-udp.idgm",
+            "sar_serial[0].rcvin"
+          ],
+          "n_sar_sel": 20,
+          "n_pcap_sel": 0
+        },
+        "lgbm": {
+          "f1_eval": 0.6301350269059784,
+          "f1_macro": 0.5041080215247827,
+          "per_class_f1": {
+            "Benign": 0.9837356396024267,
+            "DarkNexus": 0.5597189695550351,
+            "Gafgyt": 0.0,
+            "Generic": 0.0,
+            "Mirai": 0.9770854984664521
+          },
+          "support": {
+            "Benign": 15242,
+            "DarkNexus": 2030,
+            "Gafgyt": 2785,
+            "Generic": 474,
+            "Mirai": 116732
+          },
+          "darknexus_f1": 0.5597189695550351,
+          "gafgyt_f1": 0.0,
+          "mirai_f1": 0.9770854984664521,
+          "benign_f1": 0.9837356396024267,
+          "train_time_s": 89.31,
+          "n_features": 20,
+          "hefs_features": [
+            "sar_network.net-eicmp.oparmpb",
+            "sar_memory.commit",
+            "sar_network.net-udp.odgm",
+            "sar_network.net-edev[1].rxdrop",
+            "sar_network.net-dev[3].rxmcst",
+            "sar_network.net-sock.totsck",
+            "sar_disk[0].await",
+            "sar_network.net-sock.tcp-tw",
+            "sar_disk[0].avgrq-sz",
+            "sar_network.net-sock.udpsck",
+            "sar_serial[0].xmtin",
+            "sar_network.net-ip6.orq6",
+            "sar_cpu-load[0].sys",
+            "sar_network.net-ip6.imcpck6",
+            "sar_memory.buffers",
+            "sar_disk[0].avgqu-sz",
+            "sar_memory.anonpg",
+            "sar_paging.fault",
+            "sar_network.net-udp.idgm",
+            "sar_serial[0].rcvin"
+          ],
+          "n_sar_sel": 20,
+          "n_pcap_sel": 0
+        }
+      }
+    }
+  }
+]

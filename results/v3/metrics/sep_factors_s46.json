@@ -1,0 +1,44 @@
+{
+  "seed": 46,
+  "n_mirai": 14,
+  "cells": {
+    "smart/agent_in": {
+      "n": 14,
+      "mirai_recall": 0.35714285714285715,
+      "detected_as_malware": 0.9285714285714286,
+      "pred_counts": {
+        "DarkNexus": 7,
+        "Mirai": 5,
+        "Benign": 1,
+        "Gafgyt": 1
+      }
+    },
+    "none/agent_in": {
+      "n": 14,
+      "mirai_recall": 1.0,
+      "detected_as_malware": 1.0,
+      "pred_counts": {
+        "Mirai": 14
+      }
+    },
+    "smart/agent_out": {
+      "n": 14,
+      "mirai_recall": 0.42857142857142855,
+      "detected_as_malware": 0.8571428571428572,
+      "pred_counts": {
+        "DarkNexus": 5,
+        "Mirai": 6,
+        "Benign": 2,
+        "Gafgyt": 1
+      }
+    },
+    "none/agent_out": {
+      "n": 14,
+      "mirai_recall": 1.0,
+      "detected_as_malware": 1.0,
+      "pred_counts": {
+        "Mirai": 14
+      }
+    }
+  }
+}

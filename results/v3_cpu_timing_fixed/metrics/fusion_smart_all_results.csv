@@ -1,0 +1,2 @@
+model,accuracy,f1_macro,f1_macro_std,f1_eval,f1_eval_std,f1_weighted,roc_auc,fpr_macro,train_time_s,inference_time_s
+svm,0.706372,0.454361,0.064621,0.532264,0.031137,0.79617,0.904034,0.058968,29.905133,0.008318

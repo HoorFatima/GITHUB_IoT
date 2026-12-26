@@ -1,0 +1,14 @@
+\begin{table*}[!t]
+\centering
+\caption{CAOS-IDS closed-set flow-level Macro-F1 across same-architecture and cross-architecture conditions. The stable-class val/test gap diagnoses checkpoint-selection reliability specifically (see the discussion of engineering findings), not overall accuracy.}
+\label{tab:cross-arch}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Condition} & \textbf{Macro-F1} & \textbf{Val/test gap} & \textbf{Seeds} \\
+\midrule
+MIPSEL$\to$MIPSEL (same-arch) & 0.542 \textpm{} 0.109 & 0.013 & 10 \\
+MIPSEL+MIPS$\to$x86 (unseen) & 0.321 \textpm{} 0.087 & 0.236 & 10 \\
+MIPSEL+x86$\to$MIPS (unseen) & 0.395 \textpm{} 0.035 & 0.164 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,5 @@
+kind,executed,runs,median_flows
+Benign,False,1804,26.00000000
+Benign,True,141,27.00000000
+Malware,False,1529,26.00000000
+Malware,True,1318,272.50000000

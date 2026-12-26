@@ -1,0 +1,44 @@
+# environments, caches, local files
+venv*/
+.venv/
+__pycache__/
+.pytest_cache/
+*.cmd
+*.ps1
+*.log
+*.bak
+*.err
+
+# data: never committed, except the feature schema
+/data/*
+!/data/caos/
+/data/caos/*
+!/data/caos/schema.json
+
+# results: only what the paper uses
+/results/*
+!/results/README.md
+!/results/v3/
+!/results/v3_review/
+!/results/v3_cpu_timing_fixed/
+!/results/caos_v3/
+!/results/caos/
+!/results/v2/
+/results/v2/*
+!/results/v2/checkpoints/
+/results/v2/checkpoints/*
+!/results/v2/checkpoints/fusion_smart/
+queue/
+logs/
+/results/v3/figures/
+/results/v3/models/
+/results/v3/CHECKPOINT_INDEX*.md
+/results/caos*/predictions/
+/results/caos*/checkpoints/
+/results/caos/*
+!/results/caos/*.json
+!/results/caos/*.csv
+!/results/caos/baselines/
+!/results/caos/iot23/
+!/results/caos/cluster_eval/
+/results/v3_cpu_timing_fixed/models/

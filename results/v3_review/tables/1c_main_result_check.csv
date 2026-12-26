@@ -1,0 +1,37 @@
+runs_used,source,model,seeds,runs,test_runs,f1_four_classes,sd
+all runs (paper),system calls,xgboost,10,3924,785,0.86509201,0.05681937
+all runs (paper),system calls,rf,10,3924,785,0.85296700,0.06135706
+all runs (paper),system calls,lgbm,10,3924,785,0.85913743,0.07173398
+all runs (paper),system calls,mlp,10,3924,785,0.74751090,0.12529368
+all runs (paper),host counters,xgboost,10,3924,785,0.72896884,0.08383485
+all runs (paper),host counters,rf,10,3924,785,0.60772705,0.08764132
+all runs (paper),host counters,lgbm,10,3924,785,0.67961841,0.08994801
+all runs (paper),host counters,mlp,10,3924,785,0.50350530,0.03194965
+all runs (paper),flows,xgboost,10,3924,785,0.51196960,0.03873905
+all runs (paper),flows,rf,10,3924,785,0.51439470,0.04214933
+all runs (paper),flows,lgbm,10,3924,785,0.49393235,0.00083451
+all runs (paper),flows,mlp,10,3924,785,0.49345112,0.00065656
+one run per identical profile,system calls,xgboost,10,3814,763,0.84103870,0.07284936
+one run per identical profile,system calls,rf,10,3814,763,0.74981800,0.09058921
+one run per identical profile,system calls,lgbm,10,3814,763,0.85836077,0.07032124
+one run per identical profile,system calls,mlp,10,3814,763,0.61857029,0.10014512
+one run per identical profile,host counters,xgboost,10,3814,763,0.67516642,0.05482676
+one run per identical profile,host counters,rf,10,3814,763,0.56788422,0.06857749
+one run per identical profile,host counters,lgbm,10,3814,763,0.60919672,0.08838448
+one run per identical profile,host counters,mlp,10,3814,763,0.51380652,0.04234325
+one run per identical profile,flows,xgboost,10,3814,763,0.52448570,0.04070476
+one run per identical profile,flows,rf,10,3814,763,0.51459863,0.03222603
+one run per identical profile,flows,lgbm,10,3814,763,0.51462363,0.03400262
+one run per identical profile,flows,mlp,10,3814,763,0.49458899,0.00055088
+runs with 100 or more calls,system calls,xgboost,10,3731,746,0.91243541,0.05555285
+runs with 100 or more calls,system calls,rf,10,3731,746,0.85549891,0.09890847
+runs with 100 or more calls,system calls,lgbm,10,3731,746,0.88652660,0.08189578
+runs with 100 or more calls,system calls,mlp,10,3731,746,0.71586817,0.08738602
+runs with 100 or more calls,host counters,xgboost,10,3731,746,0.78205849,0.07840783
+runs with 100 or more calls,host counters,rf,10,3731,746,0.74517926,0.07138069
+runs with 100 or more calls,host counters,lgbm,10,3731,746,0.74997977,0.08008783
+runs with 100 or more calls,host counters,mlp,10,3731,746,0.52642903,0.05439080
+runs with 100 or more calls,flows,xgboost,10,3731,746,0.51991248,0.04431268
+runs with 100 or more calls,flows,rf,10,3731,746,0.51404897,0.04241564
+runs with 100 or more calls,flows,lgbm,10,3731,746,0.54035402,0.05001899
+runs with 100 or more calls,flows,mlp,10,3731,746,0.49350067,0.00057473

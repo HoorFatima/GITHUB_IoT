@@ -1,0 +1,376 @@
+{
+  "context": "SMOTE-enabled fusion data (the correct evaluation context for HEFS)",
+  "lambda_sweep": [
+    {
+      "lambda": 0.0,
+      "n_sar": 20,
+      "n_pcap": 0,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_memory.active",
+        "sar_network.net-sock.totsck",
+        "sar_cpu-load[0].sys",
+        "sar_network.net-sock.udpsck",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-tcp.active",
+        "sar_paging.fault",
+        "sar_network.net-dev[1].txkB",
+        "sar_network.net-eicmp.oparmpb",
+        "sar_network.net-dev[1].txpck",
+        "sar_network.net-ip.orq",
+        "sar_interrupts[11].all",
+        "sar_network.net-udp.odgm",
+        "sar_memory.slab",
+        "sar_memory.memfree",
+        "sar_network.net-tcp.oseg",
+        "sar_network.net-icmp.omsg"
+      ],
+      "xgboost": {
+        "f1_eval": 0.8316514307854923,
+        "f1_macro": 0.6653,
+        "per_class_f1": {
+          "Benign": 0.9905697445972496,
+          "DarkNexus": 0.6377934807385457,
+          "Gafgyt": 0.7132530120481928,
+          "Generic": 0.0,
+          "Mirai": 0.9849894857579813
+        }
+      },
+      "rf": {
+        "f1_eval": 0.767139198880518,
+        "f1_macro": 0.6137,
+        "per_class_f1": {
+          "Benign": 0.993988236441036,
+          "DarkNexus": 0.6377934807385457,
+          "Gafgyt": 0.4550526968381897,
+          "Generic": 0.0,
+          "Mirai": 0.9817223815043006
+        }
+      }
+    },
+    {
+      "lambda": 0.1,
+      "n_sar": 20,
+      "n_pcap": 0,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_memory.active",
+        "sar_cpu-load[0].sys",
+        "sar_network.net-sock.totsck",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-sock.udpsck",
+        "sar_network.net-udp.odgm",
+        "sar_network.net-dev[1].txkB",
+        "sar_network.net-eicmp.oparmpb",
+        "sar_paging.fault",
+        "sar_network.net-tcp.active",
+        "sar_memory.dirty",
+        "sar_network.net-dev[1].txpck",
+        "sar_process-and-context-switch.cswch",
+        "sar_interrupts[11].all",
+        "sar_network.net-ip.orq",
+        "sar_disk[0].avgqu-sz",
+        "sar_memory.memfree"
+      ],
+      "xgboost": {
+        "f1_eval": 0.8927691738958411,
+        "f1_macro": 0.7142,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.6377934807385457,
+          "Gafgyt": 0.9424246710991654,
+          "Generic": 0.0,
+          "Mirai": 0.9908585437456531
+        }
+      },
+      "rf": {
+        "f1_eval": 0.8497482543119683,
+        "f1_macro": 0.6798,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.6377934807385457,
+          "Gafgyt": 0.7740242702525418,
+          "Generic": 0.0,
+          "Mirai": 0.9871752662567856
+        }
+      }
+    },
+    {
+      "lambda": 0.3,
+      "n_sar": 20,
+      "n_pcap": 0,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-udp.odgm",
+        "sar_cpu-load[0].sys",
+        "sar_network.net-sock.udpsck",
+        "sar_memory.cached",
+        "sar_memory.active",
+        "sar_disk[0].await",
+        "sar_network.net-dev[3].rxmcst",
+        "sar_network.net-edev[1].rxdrop",
+        "sar_network.net-ip6.omcpck6",
+        "sar_network.net-udp.idgm",
+        "sar_network.net-sock.totsck",
+        "sar_memory.buffers",
+        "sar_io.io-writes.wtps",
+        "sar_process-and-context-switch.cswch",
+        "sar_network.net-ip.idel",
+        "sar_network.net-eicmp.oparmpb"
+      ],
+      "xgboost": {
+        "f1_eval": 0.8441219076231954,
+        "f1_macro": 0.6753,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.5073436083408885,
+          "Gafgyt": 0.8844928305894849,
+          "Generic": 0.0,
+          "Mirai": 0.9846511915624082
+        }
+      },
+      "rf": {
+        "f1_eval": 0.7329723566406878,
+        "f1_macro": 0.5864,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.6377934807385457,
+          "Gafgyt": 0.3131768953068592,
+          "Generic": 0.0,
+          "Mirai": 0.9809190505173463
+        }
+      }
+    },
+    {
+      "lambda": 0.5,
+      "n_sar": 20,
+      "n_pcap": 0,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-udp.odgm",
+        "sar_disk[0].avgrq-sz",
+        "sar_cpu-load[0].sys",
+        "sar_disk[0].await",
+        "sar_network.net-edev[1].rxdrop",
+        "sar_network.net-dev[3].rxmcst",
+        "sar_network.net-ip6.omcpck6",
+        "sar_network.net-sock.udpsck",
+        "sar_memory.buffers",
+        "sar_network.net-udp.idgm",
+        "sar_network.net-ip.idel",
+        "sar_network.net-sock.tcp-tw",
+        "sar_network.softnet[0].squeezd",
+        "sar_memory.active",
+        "sar_queue.ldavg-5",
+        "sar_process-and-context-switch.cswch"
+      ],
+      "xgboost": {
+        "f1_eval": 0.8461780171799576,
+        "f1_macro": 0.6769,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.453416149068323,
+          "Gafgyt": 0.9424246710991654,
+          "Generic": 0.0,
+          "Mirai": 0.988871248552342
+        }
+      },
+      "rf": {
+        "f1_eval": 0.6863911076065536,
+        "f1_macro": 0.5491,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.453416149068323,
+          "Gafgyt": 0.3131768953068592,
+          "Generic": 0.0,
+          "Mirai": 0.9789713860510321
+        }
+      }
+    },
+    {
+      "lambda": 0.7,
+      "n_sar": 18,
+      "n_pcap": 2,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_disk[0].wr_sec",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-udp.odgm",
+        "sar_network.net-dev[3].rxmcst",
+        "sar_disk[0].await",
+        "sar_network.net-edev[1].rxdrop",
+        "sar_cpu-load[0].sys",
+        "sar_network.net-ip6.omcpck6",
+        "sar_memory.buffers",
+        "sar_network.net-udp.idgm",
+        "sar_network.net-sock.udpsck",
+        "sar_network.softnet[0].squeezd",
+        "sar_network.net-sock.tcp-tw",
+        "sar_network.net-ip.idel",
+        "sar_process-and-context-switch.cswch",
+        "Rate",
+        "Telnet"
+      ],
+      "xgboost": {
+        "f1_eval": 0.776317836187373,
+        "f1_macro": 0.6211,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.4073471285747501,
+          "Gafgyt": 0.7154639175257732,
+          "Generic": 0.0,
+          "Mirai": 0.982460298648969
+        }
+      },
+      "rf": {
+        "f1_eval": 0.674573049652168,
+        "f1_macro": 0.5397,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.40782122905027934,
+          "Gafgyt": 0.3131768953068592,
+          "Generic": 0.0,
+          "Mirai": 0.9772940742515335
+        }
+      }
+    },
+    {
+      "lambda": 0.9,
+      "n_sar": 17,
+      "n_pcap": 3,
+      "selected_features": [
+        "sar_serial[0].xmtin",
+        "sar_memory.commit",
+        "sar_network.net-etcp.retrseg",
+        "sar_disk[0].wr_sec",
+        "sar_network.net-udp.odgm",
+        "sar_network.net-ip6.imcpck6",
+        "sar_network.net-dev[3].rxmcst",
+        "sar_disk[0].await",
+        "sar_network.net-edev[1].rxdrop",
+        "sar_network.net-ip6.omcpck6",
+        "sar_cpu-load[0].sys",
+        "sar_memory.buffers",
+        "sar_network.net-udp.idgm",
+        "sar_network.softnet[0].squeezd",
+        "sar_network.net-sock.udpsck",
+        "sar_network.net-sock.tcp-tw",
+        "Rate",
+        "sar_network.net-ip.idel",
+        "IGMP",
+        "ece_flag_number"
+      ],
+      "xgboost": {
+        "f1_eval": 0.8448853644154968,
+        "f1_macro": 0.6759,
+        "per_class_f1": {
+          "Benign": 0.9984938772837404,
+          "DarkNexus": 0.45003853069612126,
+          "Gafgyt": 0.9424246710991654,
+          "Generic": 0.0,
+          "Mirai": 0.9885843785829598
+        }
+      },
+      "rf": {
+        "f1_eval": 0.674573049652168,
+        "f1_macro": 0.5397,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.40782122905027934,
+          "Gafgyt": 0.3131768953068592,
+          "Generic": 0.0,
+          "Mirai": 0.9772940742515335
+        }
+      }
+    }
+  ],
+  "baselines": {
+    "Gini-only": {
+      "n_features": 20,
+      "xgboost": {
+        "f1_eval": 0.644414211011842,
+        "f1_macro": 0.5155,
+        "per_class_f1": {
+          "Benign": 0.9999346191565871,
+          "DarkNexus": 0.5818257433977958,
+          "Gafgyt": 0.02159730033745782,
+          "Generic": 0.0,
+          "Mirai": 0.974299181155527
+        }
+      },
+      "rf": {
+        "f1_eval": 0.700095228319006,
+        "f1_macro": 0.5601,
+        "per_class_f1": {
+          "Benign": 0.9996405111278146,
+          "DarkNexus": 0.5818257433977958,
+          "Gafgyt": 0.244538407329105,
+          "Generic": 0.0,
+          "Mirai": 0.9743762514213083
+        }
+      }
+    },
+    "MI-only": {
+      "n_features": 20,
+      "xgboost": {
+        "f1_eval": 0.697408079016216,
+        "f1_macro": 0.5579,
+        "per_class_f1": {
+          "Benign": 0.9926978872553792,
+          "DarkNexus": 0.5553842765910593,
+          "Gafgyt": 0.26620636747219023,
+          "Generic": 0.0,
+          "Mirai": 0.9753437847462355
+        }
+      },
+      "rf": {
+        "f1_eval": 0.7138868451978393,
+        "f1_macro": 0.5711,
+        "per_class_f1": {
+          "Benign": 0.9982377129430194,
+          "DarkNexus": 0.6470455059995472,
+          "Gafgyt": 0.24575892857142856,
+          "Generic": 0.0,
+          "Mirai": 0.9645052332773617
+        }
+      }
+    },
+    "No-selection": {
+      "n_features": 133,
+      "xgboost": {
+        "f1_eval": 0.8755451149054199,
+        "f1_macro": 0.7004,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.5718373186184345,
+          "Gafgyt": 0.9424246710991654,
+          "Generic": 0.0,
+          "Mirai": 0.9879184699040799
+        }
+      },
+      "rf": {
+        "f1_eval": 0.5796677750656444,
+        "f1_macro": 0.4637,
+        "per_class_f1": {
+          "Benign": 1.0,
+          "DarkNexus": 0.3432215137233158,
+          "Gafgyt": 0.0,
+          "Generic": 0.0,
+          "Mirai": 0.9754495865392617
+        }
+      }
+    }
+  }
+}

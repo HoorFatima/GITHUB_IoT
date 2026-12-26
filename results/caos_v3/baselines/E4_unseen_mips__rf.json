@@ -1,0 +1,1744 @@
+[
+  {
+    "seed": 42,
+    "model": "rf",
+    "elapsed_s": 95.47796050000034,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.484677344247758,
+        "weighted_f1": 0.9343667784545457,
+        "mcc": 0.7683315452810912,
+        "macro_fpr": 0.050605807006588996,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.22872523983711782,
+            "precision": 1.0,
+            "recall": 0.12913029925187033,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.23149387674153404,
+            "precision": 0.19827586206896552,
+            "recall": 0.27808219178082194,
+            "fpr": 0.027811332539804133,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9631676046601382,
+            "precision": 0.9585615397602566,
+            "recall": 0.9678181492751029,
+            "fpr": 0.22521770249314088,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9484808296437393,
+        "pr_auc_macro": 0.5432582846958715
+      },
+      "hash_level": {
+        "macro_f1": 0.5576988666608595,
+        "weighted_f1": 0.9833701409935244,
+        "mcc": 0.9723667389169666,
+        "macro_fpr": 0.004216865852515001,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.4727272727272727,
+            "precision": 1.0,
+            "recall": 0.30952380952380953,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.3333333333333333,
+            "precision": 0.5,
+            "recall": 0.25,
+            "fpr": 0.0014921661278288984,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9824337272436922,
+            "precision": 0.9691241335853812,
+            "recall": 0.9961139896373057,
+            "fpr": 0.019592163134746102,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5576988666608595,
+      "train_test_hash_macro_f1_gap": 0.44230113333914045,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 43,
+    "model": "rf",
+    "elapsed_s": 98.23661069999798,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.4800541897054808,
+        "weighted_f1": 0.9344262989284956,
+        "mcc": 0.7707291408726628,
+        "macro_fpr": 0.05179171745530624,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.2437555601177034,
+            "precision": 1.0,
+            "recall": 0.13879364089775562,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.19248964319123346,
+            "precision": 0.17459393939393938,
+            "recall": 0.21447290053603335,
+            "fpr": 0.025078665456731052,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9640257452184671,
+            "precision": 0.9571701515210075,
+            "recall": 0.9709802517749537,
+            "fpr": 0.23387992181980014,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.951451645310825,
+        "pr_auc_macro": 0.5614315479496986
+      },
+      "hash_level": {
+        "macro_f1": 0.5625486565595458,
+        "weighted_f1": 0.9841145246586303,
+        "mcc": 0.9738855287466387,
+        "macro_fpr": 0.004037420097864858,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5263157894736842,
+            "precision": 1.0,
+            "recall": 0.35714285714285715,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.30303030303030304,
+            "precision": 0.5555555555555556,
+            "recall": 0.20833333333333334,
+            "fpr": 0.000994777418552599,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9833971902937421,
+            "precision": 0.9697732997481109,
+            "recall": 0.9974093264248705,
+            "fpr": 0.01919232307077169,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5625486565595458,
+      "train_test_hash_macro_f1_gap": 0.4374513434404542,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 44,
+    "model": "rf",
+    "elapsed_s": 101.85548379999818,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.4736783759232285,
+        "weighted_f1": 0.9334411933828134,
+        "mcc": 0.7679591445336998,
+        "macro_fpr": 0.05283294544491964,
+        "per_class": {
+          "Benign": {
+            "f1": 0.9999487868894437,
+            "precision": 1.0,
+            "recall": 0.9998975790241842,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.23808869971165728,
+            "precision": 1.0,
+            "recall": 0.13513092269326682,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.16662573338791103,
+            "precision": 0.15376479476202468,
+            "recall": 0.18183442525312687,
+            "fpr": 0.024751629288298587,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9637286596271306,
+            "precision": 0.956217571368161,
+            "recall": 0.9713586812924562,
+            "fpr": 0.23941309793629964,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9587516302521977,
+        "pr_auc_macro": 0.5724948543702135
+      },
+      "hash_level": {
+        "macro_f1": 0.5465539246968729,
+        "weighted_f1": 0.9832870948479258,
+        "mcc": 0.9728820658507437,
+        "macro_fpr": 0.004197356123454623,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.25,
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "fpr": 0.000994777418552599,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.982769623484365,
+            "precision": 0.9685534591194969,
+            "recall": 0.9974093264248705,
+            "fpr": 0.019992003198720514,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5465539246968729,
+      "train_test_hash_macro_f1_gap": 0.4534460753031271,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 45,
+    "model": "rf",
+    "elapsed_s": 101.77749119999498,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.48878578410686496,
+        "weighted_f1": 0.9360271240351327,
+        "mcc": 0.7760717157302982,
+        "macro_fpr": 0.049986904720960165,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.23808869971165728,
+            "precision": 1.0,
+            "recall": 0.13513092269326682,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.24118604230699692,
+            "precision": 0.21293382587677293,
+            "recall": 0.27808219178082194,
+            "fpr": 0.025423379255889597,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9646541785156704,
+            "precision": 0.9587989438303662,
+            "recall": 0.9705813666078567,
+            "fpr": 0.22451114434891126,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9425252116729024,
+        "pr_auc_macro": 0.5472820770007705
+      },
+      "hash_level": {
+        "macro_f1": 0.5672676733528661,
+        "weighted_f1": 0.9841374165757311,
+        "mcc": 0.973887167313584,
+        "macro_fpr": 0.004037420097864858,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.35294117647058826,
+            "precision": 0.6,
+            "recall": 0.25,
+            "fpr": 0.000994777418552599,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9833971902937421,
+            "precision": 0.9697732997481109,
+            "recall": 0.9974093264248705,
+            "fpr": 0.01919232307077169,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5672676733528661,
+      "train_test_hash_macro_f1_gap": 0.4327323266471339,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 46,
+    "model": "rf",
+    "elapsed_s": 95.58434839999973,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.4738233393757418,
+        "weighted_f1": 0.932970280898868,
+        "mcc": 0.7650634081206765,
+        "macro_fpr": 0.05255734925591064,
+        "per_class": {
+          "Benign": {
+            "f1": 0.999551707354561,
+            "precision": 1.0,
+            "recall": 0.9991038164616113,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.21839639014231169,
+            "precision": 1.0,
+            "recall": 0.12258416458852868,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.18813019173501908,
+            "precision": 0.16755071654569142,
+            "recall": 0.21447290053603335,
+            "fpr": 0.026355874276690276,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9630384076468173,
+            "precision": 0.956660106642445,
+            "recall": 0.9695023310917351,
+            "fpr": 0.23643087200286295,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9547918267479101,
+        "pr_auc_macro": 0.5506053355255685
+      },
+      "hash_level": {
+        "macro_f1": 0.5439312018667116,
+        "weighted_f1": 0.9822420164555967,
+        "mcc": 0.9708756204710346,
+        "macro_fpr": 0.004486999032766898,
+        "per_class": {
+          "Benign": {
+            "f1": 0.9995888157894737,
+            "precision": 1.0,
+            "recall": 0.9991779695848746,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.4444444444444444,
+            "precision": 1.0,
+            "recall": 0.2857142857142857,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.29411764705882354,
+            "precision": 0.5,
+            "recall": 0.20833333333333334,
+            "fpr": 0.0012434717731907485,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9815051020408163,
+            "precision": 0.9667085427135679,
+            "recall": 0.9967616580310881,
+            "fpr": 0.021191523390643743,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5439312018667116,
+      "train_test_hash_macro_f1_gap": 0.4560687981332884,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 45,
+      "n_features": 376,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.active",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 47,
+    "model": "rf",
+    "elapsed_s": 137.83985240000038,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.4650097234131527,
+        "weighted_f1": 0.9325523114000334,
+        "mcc": 0.7667615133737092,
+        "macro_fpr": 0.05364749437074355,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.20606738431427374,
+            "precision": 1.0,
+            "recall": 0.11486907730673317,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.15528848828798753,
+            "precision": 0.14569847567341826,
+            "recall": 0.1662298987492555,
+            "fpr": 0.024107868902690534,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9636927444635026,
+            "precision": 0.9554261780104712,
+            "recall": 0.9721036078651972,
+            "fpr": 0.24412960295102726,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9422227426767472,
+        "pr_auc_macro": 0.549293653652014
+      },
+      "hash_level": {
+        "macro_f1": 0.5369952572087342,
+        "weighted_f1": 0.9826427108973408,
+        "mcc": 0.9723916026307097,
+        "macro_fpr": 0.004307553278116756,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.4444444444444444,
+            "precision": 1.0,
+            "recall": 0.2857142857142857,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.25806451612903225,
+            "precision": 0.5714285714285714,
+            "recall": 0.16666666666666666,
+            "fpr": 0.0007460830639144492,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9824673254701944,
+            "precision": 0.9673571876961707,
+            "recall": 0.9980569948186528,
+            "fpr": 0.020791683326669332,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5369952572087342,
+      "train_test_hash_macro_f1_gap": 0.4630047427912658,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 45,
+      "n_features": 376,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.active",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 48,
+    "model": "rf",
+    "elapsed_s": 117.02159440000105,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.4912349874225403,
+        "weighted_f1": 0.9375467228617964,
+        "mcc": 0.783897614833161,
+        "macro_fpr": 0.0494897764018591,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.23772574332211768,
+            "precision": 1.0,
+            "recall": 0.13489713216957605,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.2523033692685958,
+            "precision": 0.23089857079274023,
+            "recall": 0.27808219178082194,
+            "fpr": 0.022910209420998667,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.966145824521988,
+            "precision": 0.9589121371229765,
+            "recall": 0.9734894781252397,
+            "fpr": 0.22453867258829682,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9400489012051952,
+        "pr_auc_macro": 0.5483492137496874
+      },
+      "hash_level": {
+        "macro_f1": 0.5718091895341416,
+        "weighted_f1": 0.9845159315707229,
+        "mcc": 0.9749083905405773,
+        "macro_fpr": 0.003937942356009598,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.375,
+            "precision": 0.75,
+            "recall": 0.25,
+            "fpr": 0.0004973887092762995,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9840459476707084,
+            "precision": 0.969811320754717,
+            "recall": 0.9987046632124352,
+            "fpr": 0.01919232307077169,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5718091895341416,
+      "train_test_hash_macro_f1_gap": 0.4281908104658584,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 49,
+    "model": "rf",
+    "elapsed_s": 124.177592,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.47612542824988385,
+        "weighted_f1": 0.9322281247546141,
+        "mcc": 0.7596584648195858,
+        "macro_fpr": 0.05258786438480596,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.23784674539961548,
+            "precision": 1.0,
+            "recall": 0.13497506234413964,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.1809002310861047,
+            "precision": 0.1564156024672053,
+            "recall": 0.21447290053603335,
+            "fpr": 0.028609772194265377,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9618801647636991,
+            "precision": 0.9569178289028614,
+            "recall": 0.9668942357684079,
+            "fpr": 0.23432954972976444,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9210082172278969,
+        "pr_auc_macro": 0.566739826381926
+      },
+      "hash_level": {
+        "macro_f1": 0.5519772807951722,
+        "weighted_f1": 0.9831996008693465,
+        "mcc": 0.9718555401748952,
+        "macro_fpr": 0.004266604723442631,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.2777777777777778,
+            "precision": 0.4166666666666667,
+            "recall": 0.20833333333333334,
+            "fpr": 0.001740860482467048,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.982108626198083,
+            "precision": 0.9691046658259773,
+            "recall": 0.9954663212435233,
+            "fpr": 0.019592163134746102,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5519772807951722,
+      "train_test_hash_macro_f1_gap": 0.44802271920482784,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 50,
+    "model": "rf",
+    "elapsed_s": 107.86861769999814,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.48527504345560146,
+        "weighted_f1": 0.9350544890542337,
+        "mcc": 0.7720812252430349,
+        "macro_fpr": 0.05139009978745569,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.2696871628910464,
+            "precision": 1.0,
+            "recall": 0.15586034912718205,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.19248449861022024,
+            "precision": 0.17458547464365365,
+            "recall": 0.21447290053603335,
+            "fpr": 0.025080138592624892,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9642035557767407,
+            "precision": 0.9575224541461372,
+            "recall": 0.9709785471374875,
+            "fpr": 0.23187036034465355,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9241799504452152,
+        "pr_auc_macro": 0.5396825857022747
+      },
+      "hash_level": {
+        "macro_f1": 0.5625486565595458,
+        "weighted_f1": 0.9841145246586303,
+        "mcc": 0.9738855287466387,
+        "macro_fpr": 0.004037420097864858,
+        "per_class": {
+          "Benign": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5263157894736842,
+            "precision": 1.0,
+            "recall": 0.35714285714285715,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.30303030303030304,
+            "precision": 0.5555555555555556,
+            "recall": 0.20833333333333334,
+            "fpr": 0.000994777418552599,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.9833971902937421,
+            "precision": 0.9697732997481109,
+            "recall": 0.9974093264248705,
+            "fpr": 0.01919232307077169,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5625486565595458,
+      "train_test_hash_macro_f1_gap": 0.4374513434404542,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  },
+  {
+    "seed": 51,
+    "model": "rf",
+    "elapsed_s": 105.6914254000003,
+    "held_out_family": null,
+    "n_train_hashes": 7365,
+    "n_val_hashes": 819,
+    "n_test_hashes": 4045,
+    "closed_set": {
+      "flow_level": {
+        "macro_f1": 0.48875663781494627,
+        "weighted_f1": 0.9359927464812052,
+        "mcc": 0.7759298539674403,
+        "macro_fpr": 0.050042096105504176,
+        "per_class": {
+          "Benign": {
+            "f1": 0.9997951160795462,
+            "precision": 1.0,
+            "recall": 0.9995903160967367,
+            "fpr": 0.0,
+            "n_support": 78109
+          },
+          "DarkNexus": {
+            "f1": 0.23808869971165728,
+            "precision": 1.0,
+            "recall": 0.13513092269326682,
+            "fpr": 0.0,
+            "n_support": 12832
+          },
+          "Gafgyt": {
+            "f1": 0.24126081901563107,
+            "precision": 0.21305042208532968,
+            "recall": 0.27808219178082194,
+            "fpr": 0.025405701625163517,
+            "n_support": 16790
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 1248
+          },
+          "Mirai": {
+            "f1": 0.9646385542678965,
+            "precision": 0.9587481141225281,
+            "recall": 0.9706018222574514,
+            "fpr": 0.22480477890235734,
+            "n_support": 586635
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 695614,
+        "roc_auc_macro": 0.9355268559074215,
+        "pr_auc_macro": 0.5588490114668019
+      },
+      "hash_level": {
+        "macro_f1": 0.5671637866719019,
+        "weighted_f1": 0.9838939705955102,
+        "mcc": 0.9733883612588113,
+        "macro_fpr": 0.00411738811065974,
+        "per_class": {
+          "Benign": {
+            "f1": 0.9997944501541624,
+            "precision": 1.0,
+            "recall": 0.9995889847924373,
+            "fpr": 0.0,
+            "n_support": 2433
+          },
+          "DarkNexus": {
+            "f1": 0.5,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "fpr": 0.0,
+            "n_support": 42
+          },
+          "Gafgyt": {
+            "f1": 0.35294117647058826,
+            "precision": 0.6,
+            "recall": 0.25,
+            "fpr": 0.000994777418552599,
+            "n_support": 24
+          },
+          "Generic": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "n_support": 2
+          },
+          "Mirai": {
+            "f1": 0.983083306734759,
+            "precision": 0.9691629955947136,
+            "recall": 0.9974093264248705,
+            "fpr": 0.019592163134746102,
+            "n_support": 1544
+          }
+        },
+        "evaluable_classes": [
+          "Benign",
+          "DarkNexus",
+          "Gafgyt",
+          "Generic",
+          "Mirai"
+        ],
+        "n_samples": 4045,
+        "n_hashes": 4045
+      }
+    },
+    "diagnostics": {
+      "train_hash_macro_f1": 1.0,
+      "test_hash_macro_f1": 0.5671637866719019,
+      "train_test_hash_macro_f1_gap": 0.4328362133280981,
+      "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+    },
+    "leakage_filter_v3": {
+      "leak_filter_fit_hashes": 12156,
+      "leak_filter_eval_hashes_excluded": 4864,
+      "leak_filter_n_removed": 44,
+      "n_features": 377,
+      "leak_filter_removed": [
+        "filesystems.%Iused__max",
+        "filesystems.%Iused__mean",
+        "filesystems.%Iused__sum",
+        "filesystems.%fsused__max",
+        "filesystems.%fsused__mean",
+        "filesystems.%fsused__sum",
+        "filesystems.%ufsused__max",
+        "filesystems.%ufsused__mean",
+        "filesystems.%ufsused__sum",
+        "filesystems.Ifree__max",
+        "filesystems.Ifree__mean",
+        "filesystems.Ifree__sum",
+        "filesystems.Iused__max",
+        "filesystems.Iused__mean",
+        "filesystems.Iused__sum",
+        "filesystems.MBfsfree__max",
+        "filesystems.MBfsfree__mean",
+        "filesystems.MBfsfree__sum",
+        "filesystems.MBfsused__max",
+        "filesystems.MBfsused__mean",
+        "filesystems.MBfsused__sum",
+        "interrupts.intr__max",
+        "interrupts.intr__mean",
+        "interrupts.intr__sum",
+        "kernel.dentunusd",
+        "kernel.inode-nr",
+        "memory.avail",
+        "memory.buffers",
+        "memory.cached",
+        "memory.kstack",
+        "memory.memfree",
+        "memory.memused",
+        "memory.memused-percent",
+        "memory.pgtbl",
+        "memory.slab",
+        "memory.vmused",
+        "network.net-sock.udpsck",
+        "network.net-sock6.raw6sck",
+        "network.net-sock6.tcp6sck",
+        "network.net-sock6.udp6sck",
+        "power-management.cpu-frequency.frequency__max",
+        "power-management.cpu-frequency.frequency__mean",
+        "power-management.cpu-frequency.frequency__sum",
+        "queue.plist-sz"
+      ]
+    }
+  }
+]

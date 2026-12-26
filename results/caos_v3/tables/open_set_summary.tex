@@ -1,0 +1,16 @@
+\begin{table*}[!t]
+\centering
+\caption{Open-set detection results per held-out family. n is the number of held-out (unknown) test hashes, the independent sample size for these estimates. UDR = Unknown Detection Rate; AUROC = known-vs-unknown separability.}
+\label{tab:open-set}
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Family} & \textbf{Protocol} & \textbf{n (hashes)} & \textbf{UDR} & \textbf{AUROC} & \textbf{Seeds} \\
+\midrule
+DarkNexus & same-arch LOFO & 39 & 0.053 \textpm{} 0.046 & 0.489 \textpm{} 0.053 & 10 \\
+Gafgyt & same-arch LOFO & 21 & 0.029 \textpm{} 0.026 & 0.690 \textpm{} 0.050 & 10 \\
+Generic & same-arch LOFO & 4 & 0.000 \textpm{} 0.000 & 0.473 \textpm{} 0.111 & 10 \\
+Tsunami & cross-arch$\to$ARM & 3 & 0.330 \textpm{} 0.471 & 0.468 \textpm{} 0.145 & 10 \\
+DarkNexus & cross-arch$\to$ARM & 88 & 0.544 \textpm{} 0.424 & 0.493 \textpm{} 0.307 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table*}

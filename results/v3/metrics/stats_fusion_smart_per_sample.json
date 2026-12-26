@@ -1,0 +1,557 @@
+{
+  "adaboost": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 370,
+      "never_correct": 926,
+      "per_sample_accuracy_mean": 0.344533126782066
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 26,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.8872549019607843
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 0,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.08333333333333333
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 16,
+      "never_correct": 1297,
+      "per_sample_accuracy_mean": 0.015546324269889224
+    }
+  },
+  "autoencoder": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2118,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9991356278484991
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 2,
+      "never_correct": 28,
+      "per_sample_accuracy_mean": 0.10784313725490195
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 2,
+      "never_correct": 13,
+      "per_sample_accuracy_mean": 0.17592592592592593
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.16666666666666666
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1262,
+      "never_correct": 10,
+      "per_sample_accuracy_mean": 0.9754028197381672
+    }
+  },
+  "bilstm": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2097,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.9951595159515952
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 1,
+      "never_correct": 26,
+      "per_sample_accuracy_mean": 0.1102941176470588
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 0,
+      "never_correct": 14,
+      "per_sample_accuracy_mean": 0.125
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.29166666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1181,
+      "never_correct": 20,
+      "per_sample_accuracy_mean": 0.9461732124874119
+    }
+  },
+  "caos": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2113,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.998153386767248
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 0,
+      "never_correct": 29,
+      "per_sample_accuracy_mean": 0.06372549019607843
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 1,
+      "never_correct": 16,
+      "per_sample_accuracy_mean": 0.07407407407407407
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.16666666666666666
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1255,
+      "never_correct": 14,
+      "per_sample_accuracy_mean": 0.9728851963746223
+    }
+  },
+  "cnn1d": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2117,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9988213107024988
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 3,
+      "never_correct": 27,
+      "per_sample_accuracy_mean": 0.14215686274509803
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 0,
+      "never_correct": 13,
+      "per_sample_accuracy_mean": 0.1111111111111111
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.375
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1246,
+      "never_correct": 17,
+      "per_sample_accuracy_mean": 0.9672834843907352
+    }
+  },
+  "cnn_lstm": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2117,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 0.999017758918749
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 2,
+      "never_correct": 29,
+      "per_sample_accuracy_mean": 0.0980392156862745
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 0,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.06481481481481481
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.29166666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1228,
+      "never_correct": 12,
+      "per_sample_accuracy_mean": 0.9651183282980865
+    }
+  },
+  "dt": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2118,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.998978469275499
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 15,
+      "never_correct": 7,
+      "per_sample_accuracy_mean": 0.622549019607843
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 9,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.6388888888888888
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.41666666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1133,
+      "never_correct": 49,
+      "per_sample_accuracy_mean": 0.918013595166163
+    }
+  },
+  "extratrees": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2121,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 1.0
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 13,
+      "never_correct": 18,
+      "per_sample_accuracy_mean": 0.42156862745098034
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 6,
+      "never_correct": 9,
+      "per_sample_accuracy_mean": 0.4259259259259259
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.08333333333333333
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1311,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9947129909365559
+    }
+  },
+  "lgbm": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2120,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 0.9997642621404997
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 14,
+      "never_correct": 11,
+      "per_sample_accuracy_mean": 0.5465686274509804
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 4,
+      "never_correct": 8,
+      "per_sample_accuracy_mean": 0.4027777777777778
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.41666666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1298,
+      "never_correct": 5,
+      "per_sample_accuracy_mean": 0.989551863041289
+    }
+  },
+  "lr": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2110,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9974383152600974
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 17,
+      "never_correct": 5,
+      "per_sample_accuracy_mean": 0.6691176470588235
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 8,
+      "never_correct": 8,
+      "per_sample_accuracy_mean": 0.4907407407407407
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.25
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 791,
+      "never_correct": 303,
+      "per_sample_accuracy_mean": 0.6862160120845922
+    }
+  },
+  "mlp": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2118,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9992534967782492
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 1,
+      "never_correct": 28,
+      "per_sample_accuracy_mean": 0.10784313725490195
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 1,
+      "never_correct": 14,
+      "per_sample_accuracy_mean": 0.11574074074074073
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.375
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1242,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.966100201409869
+    }
+  },
+  "nb": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2090,
+      "never_correct": 15,
+      "per_sample_accuracy_mean": 0.9895568128241398
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 29,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.9117647058823529
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 12,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.7407407407407407
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.41666666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 407,
+      "never_correct": 851,
+      "per_sample_accuracy_mean": 0.3317094662638469
+    }
+  },
+  "rf": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2119,
+      "never_correct": 1,
+      "per_sample_accuracy_mean": 0.9992927864214993
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 18,
+      "never_correct": 12,
+      "per_sample_accuracy_mean": 0.5808823529411765
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 4,
+      "never_correct": 8,
+      "per_sample_accuracy_mean": 0.39814814814814814
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.0
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1311,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9942472306143002
+    }
+  },
+  "svm": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2109,
+      "never_correct": 4,
+      "per_sample_accuracy_mean": 0.9963853528209963
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 22,
+      "never_correct": 5,
+      "per_sample_accuracy_mean": 0.7377450980392156
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 9,
+      "never_correct": 7,
+      "per_sample_accuracy_mean": 0.5462962962962963
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 0,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.25
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 716,
+      "never_correct": 383,
+      "per_sample_accuracy_mean": 0.6259189325276938
+    }
+  },
+  "xgboost": {
+    "Benign": {
+      "n_distinct_tested": 2121,
+      "tests_per_sample_mean": 2.2395096652522395,
+      "always_correct": 2120,
+      "never_correct": 0,
+      "per_sample_accuracy_mean": 0.9998428414269998
+    },
+    "DarkNexus": {
+      "n_distinct_tested": 34,
+      "tests_per_sample_mean": 2.3529411764705883,
+      "always_correct": 14,
+      "never_correct": 13,
+      "per_sample_accuracy_mean": 0.5196078431372548
+    },
+    "Gafgyt": {
+      "n_distinct_tested": 18,
+      "tests_per_sample_mean": 2.2222222222222223,
+      "always_correct": 10,
+      "never_correct": 6,
+      "per_sample_accuracy_mean": 0.5972222222222222
+    },
+    "Generic": {
+      "n_distinct_tested": 4,
+      "tests_per_sample_mean": 2.5,
+      "always_correct": 1,
+      "never_correct": 2,
+      "per_sample_accuracy_mean": 0.41666666666666663
+    },
+    "Mirai": {
+      "n_distinct_tested": 1324,
+      "tests_per_sample_mean": 2.243202416918429,
+      "always_correct": 1304,
+      "never_correct": 3,
+      "per_sample_accuracy_mean": 0.9924471299093656
+    }
+  }
+}

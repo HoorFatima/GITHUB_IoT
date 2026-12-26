@@ -1,0 +1,14 @@
+\begin{table}[!htb]
+\centering
+\caption{E6b: component ablation across architectures (training on MIPSEL+MIPS, testing on x86), which E6 cannot measure.}
+\label{tab:e6b}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Variant} & \textbf{Macro-F1} & \textbf{$\Delta$ vs full} \\
+\midrule
+full &0.321 \textpm{} 0.087 & -- \\
+no SupCon &0.320 \textpm{} 0.071 & \textminus{}0.000 \\
+no GRL &0.299 \textpm{} 0.118 & \textminus{}0.022 \\
+\bottomrule
+\end{tabular}
+\end{table}

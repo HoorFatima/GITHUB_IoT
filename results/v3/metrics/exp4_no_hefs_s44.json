@@ -1,0 +1,173 @@
+[
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "all_134",
+    "model": "xgboost",
+    "n_features": 134,
+    "f1_macro": 0.5825,
+    "f1_eval": 0.7281,
+    "accuracy": 0.969,
+    "per_class_f1": {
+      "Benign": 0.9985456190814777,
+      "DarkNexus": 0.231105559025609,
+      "Gafgyt": 0.7009155645981688,
+      "Generic": 0.0,
+      "Mirai": 0.9817809771562541
+    },
+    "darknexus_f1": 0.231105559025609,
+    "gafgyt_f1": 0.7009155645981688,
+    "train_time_s": 50.38
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "all_134",
+    "model": "rf",
+    "n_features": 134,
+    "f1_macro": 0.5803,
+    "f1_eval": 0.7254,
+    "accuracy": 0.9692,
+    "per_class_f1": {
+      "Benign": 1.0,
+      "DarkNexus": 0.2188679245283019,
+      "Gafgyt": 0.7009155645981688,
+      "Generic": 0.0,
+      "Mirai": 0.9818920679185051
+    },
+    "darknexus_f1": 0.2188679245283019,
+    "gafgyt_f1": 0.7009155645981688,
+    "train_time_s": 253.19
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "all_134",
+    "model": "lgbm",
+    "n_features": 134,
+    "f1_macro": 0.4357,
+    "f1_eval": 0.5446,
+    "accuracy": 0.9582,
+    "per_class_f1": {
+      "Benign": 1.0,
+      "DarkNexus": 0.20278833967046894,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.9755819676613742
+    },
+    "darknexus_f1": 0.20278833967046894,
+    "gafgyt_f1": 0.0,
+    "train_time_s": 148.28
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "pcap_28",
+    "model": "xgboost",
+    "n_features": 28,
+    "f1_macro": 0.5082,
+    "f1_eval": 0.5774,
+    "accuracy": 0.7145,
+    "per_class_f1": {
+      "Benign": 0.96284238534982,
+      "DarkNexus": 0.053408985784328844,
+      "Gafgyt": 0.4912877178070548,
+      "Generic": 0.2313705054715998,
+      "Mirai": 0.8019435092475187
+    },
+    "darknexus_f1": 0.053408985784328844,
+    "gafgyt_f1": 0.4912877178070548,
+    "train_time_s": 29.51
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "pcap_28",
+    "model": "rf",
+    "n_features": 28,
+    "f1_macro": 0.4717,
+    "f1_eval": 0.57,
+    "accuracy": 0.8172,
+    "per_class_f1": {
+      "Benign": 0.9642125177360871,
+      "DarkNexus": 0.04895738893925657,
+      "Gafgyt": 0.3839628123184195,
+      "Generic": 0.07829181494661921,
+      "Mirai": 0.8830416158837243
+    },
+    "darknexus_f1": 0.04895738893925657,
+    "gafgyt_f1": 0.3839628123184195,
+    "train_time_s": 384.94
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "pcap_28",
+    "model": "lgbm",
+    "n_features": 28,
+    "f1_macro": 0.4678,
+    "f1_eval": 0.555,
+    "accuracy": 0.7129,
+    "per_class_f1": {
+      "Benign": 0.9577933285216682,
+      "DarkNexus": 0.052004877698873825,
+      "Gafgyt": 0.4085270384198482,
+      "Generic": 0.11886174767061193,
+      "Mirai": 0.8017332649341293
+    },
+    "darknexus_f1": 0.052004877698873825,
+    "gafgyt_f1": 0.4085270384198482,
+    "train_time_s": 52.46
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "sar_106",
+    "model": "xgboost",
+    "n_features": 106,
+    "f1_macro": 0.5811,
+    "f1_eval": 0.7264,
+    "accuracy": 0.9676,
+    "per_class_f1": {
+      "Benign": 0.9926106791749663,
+      "DarkNexus": 0.231105559025609,
+      "Gafgyt": 0.7009155645981688,
+      "Generic": 0.0,
+      "Mirai": 0.9809159954815543
+    },
+    "darknexus_f1": 0.231105559025609,
+    "gafgyt_f1": 0.7009155645981688,
+    "train_time_s": 49.39
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "sar_106",
+    "model": "rf",
+    "n_features": 106,
+    "f1_macro": 0.5828,
+    "f1_eval": 0.7285,
+    "accuracy": 0.9694,
+    "per_class_f1": {
+      "Benign": 1.0,
+      "DarkNexus": 0.231105559025609,
+      "Gafgyt": 0.7009155645981688,
+      "Generic": 0.0,
+      "Mirai": 0.9819911561255756
+    },
+    "darknexus_f1": 0.231105559025609,
+    "gafgyt_f1": 0.7009155645981688,
+    "train_time_s": 213.37
+  },
+  {
+    "experiment": "exp4_no_hefs",
+    "subset": "sar_106",
+    "model": "lgbm",
+    "n_features": 106,
+    "f1_macro": 0.4357,
+    "f1_eval": 0.5447,
+    "accuracy": 0.9582,
+    "per_class_f1": {
+      "Benign": 1.0,
+      "DarkNexus": 0.20304568527918782,
+      "Gafgyt": 0.0,
+      "Generic": 0.0,
+      "Mirai": 0.9756006416566407
+    },
+    "darknexus_f1": 0.20304568527918782,
+    "gafgyt_f1": 0.0,
+    "train_time_s": 143.51
+  }
+]

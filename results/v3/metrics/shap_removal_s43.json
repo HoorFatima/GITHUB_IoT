@@ -1,0 +1,449 @@
+{
+  "seed": 43,
+  "tasks": {
+    "all": {
+      "class_names": [
+        "Agent",
+        "Benign",
+        "DarkNexus",
+        "Gafgyt",
+        "Generic",
+        "Mirai",
+        "Rudedevil"
+      ],
+      "steps": [
+        {
+          "k": 0,
+          "n_features": 132,
+          "f1_eval": 0.6342107042504108,
+          "family_f1": 0.5122809390005477,
+          "hash_f1_eval": 0.7199494949494949,
+          "hash_family_f1": 0.6265993265993266,
+          "next_removed": "sar_disk[0].avgqu-sz",
+          "next_removed_group": "disk"
+        },
+        {
+          "k": 1,
+          "n_features": 131,
+          "f1_eval": 0.6327682355829887,
+          "family_f1": 0.5125445046487052,
+          "hash_f1_eval": 0.7196866137717872,
+          "hash_family_f1": 0.6265993265993266,
+          "next_removed": "sar_network.softnet[0].total",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 2,
+          "n_features": 130,
+          "f1_eval": 0.6346497009477157,
+          "family_f1": 0.5128662679302874,
+          "hash_f1_eval": 0.7203781512605042,
+          "hash_family_f1": 0.6271708683473389,
+          "next_removed": "sar_disk[0].await",
+          "next_removed_group": "disk"
+        },
+        {
+          "k": 3,
+          "n_features": 129,
+          "f1_eval": 0.6318083609031999,
+          "family_f1": 0.5123794265010879,
+          "hash_f1_eval": 0.7183008493803352,
+          "hash_family_f1": 0.6254504504504504,
+          "next_removed": "sar_cpu-load[0].iowait",
+          "next_removed_group": "cpu-load"
+        },
+        {
+          "k": 4,
+          "n_features": 128,
+          "f1_eval": 0.6314681942365213,
+          "family_f1": 0.5123206584949228,
+          "hash_f1_eval": 0.7176066043056752,
+          "hash_family_f1": 0.6248730964467005,
+          "next_removed": "sar_network.net-dev[3].rxmcst",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 5,
+          "n_features": 127,
+          "f1_eval": 0.629996038625037,
+          "family_f1": 0.5120647040151657,
+          "hash_f1_eval": 0.7176066043056752,
+          "hash_family_f1": 0.6248730964467005,
+          "next_removed": "sar_interrupts[6].all",
+          "next_removed_group": "interrupts"
+        },
+        {
+          "k": 6,
+          "n_features": 126,
+          "f1_eval": 0.6681198863973925,
+          "family_f1": 0.5603482853606918,
+          "hash_f1_eval": 0.7860738890150655,
+          "hash_family_f1": 0.7154654654654654,
+          "next_removed": "sar_network.net-etcp.retrseg",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 7,
+          "n_features": 125,
+          "f1_eval": 0.6321850835752065,
+          "family_f1": 0.5124459367372239,
+          "hash_f1_eval": 0.7189941828333357,
+          "hash_family_f1": 0.6260258572231591,
+          "next_removed": "sar_network.net-dev[1].rxkB",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 8,
+          "n_features": 124,
+          "f1_eval": 0.6928265743631903,
+          "family_f1": 0.5935690770209067,
+          "hash_f1_eval": 0.74756001141234,
+          "hash_family_f1": 0.6644626664931234,
+          "next_removed": "Telnet",
+          "next_removed_group": "pcap"
+        },
+        {
+          "k": 9,
+          "n_features": 123,
+          "f1_eval": 0.6304859407571962,
+          "family_f1": 0.5121520489765712,
+          "hash_f1_eval": 0.7183008493803352,
+          "hash_family_f1": 0.6254504504504504,
+          "next_removed": "syn_count",
+          "next_removed_group": "pcap"
+        },
+        {
+          "k": 10,
+          "n_features": 122,
+          "f1_eval": 0.6912377185485422,
+          "family_f1": 0.5932949709451969,
+          "hash_f1_eval": 0.7468835715159244,
+          "hash_family_f1": 0.6639119889119889,
+          "next_removed": "sar_network.net-edev[1].rxdrop",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 11,
+          "n_features": 121,
+          "f1_eval": 0.6912844306878763,
+          "family_f1": 0.5933023839892956,
+          "hash_f1_eval": 0.74756001141234,
+          "hash_family_f1": 0.6644626664931234,
+          "next_removed": "TCP",
+          "next_removed_group": "pcap"
+        },
+        {
+          "k": 12,
+          "n_features": 120,
+          "f1_eval": 0.6302926094395933,
+          "family_f1": 0.5121195322662379,
+          "hash_f1_eval": 0.7176258024288973,
+          "hash_family_f1": 0.6249016301292861,
+          "next_removed": "sar_network.net-sock.totsck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 13,
+          "n_features": 119,
+          "f1_eval": 0.6303577229917454,
+          "family_f1": 0.512129982666321,
+          "hash_f1_eval": 0.7183008493803352,
+          "hash_family_f1": 0.6254504504504504,
+          "next_removed": "sar_network.net-dev[1].ifutil-percent",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 14,
+          "n_features": 118,
+          "f1_eval": 0.6340225107279613,
+          "family_f1": 0.512758552334721,
+          "hash_f1_eval": 0.7196866137717872,
+          "hash_family_f1": 0.6265993265993266,
+          "next_removed": "Header_Length",
+          "next_removed_group": "pcap"
+        },
+        {
+          "k": 15,
+          "n_features": 117,
+          "f1_eval": 0.6949362620139781,
+          "family_f1": 0.5941503958019289,
+          "hash_f1_eval": 0.7489458359062202,
+          "hash_family_f1": 0.6656116227785706,
+          "next_removed": "sar_serial[0].xmtin",
+          "next_removed_group": "serial"
+        },
+        {
+          "k": 16,
+          "n_features": 116,
+          "f1_eval": 0.6317034202120576,
+          "family_f1": 0.5118546683114359,
+          "hash_f1_eval": 0.7185626277538042,
+          "hash_family_f1": 0.6254504504504504,
+          "next_removed": "sar_interrupts[4].all",
+          "next_removed_group": "interrupts"
+        },
+        {
+          "k": 17,
+          "n_features": 115,
+          "f1_eval": 0.6313000303122591,
+          "family_f1": 0.5117853979338941,
+          "hash_f1_eval": 0.717213361687046,
+          "hash_family_f1": 0.624354657687991,
+          "next_removed": "sar_network.net-dev[1].txpck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 18,
+          "n_features": 114,
+          "f1_eval": 0.6316696842762448,
+          "family_f1": 0.5118487053978519,
+          "hash_f1_eval": 0.7178875790638415,
+          "hash_family_f1": 0.6249016301292861,
+          "next_removed": "sar_memory.active",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 19,
+          "n_features": 113,
+          "f1_eval": 0.6013527767790581,
+          "family_f1": 0.47146223895744327,
+          "hash_f1_eval": 0.683983976108667,
+          "hash_family_f1": 0.5800488102501525,
+          "next_removed": "sar_memory.commit",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 20,
+          "n_features": 112,
+          "f1_eval": 0.6037101021018227,
+          "family_f1": 0.4726582650809555,
+          "hash_f1_eval": 0.6944569618024996,
+          "hash_family_f1": 0.5933110367892976,
+          "next_removed": "sar_network.net-sock.rawsck",
+          "next_removed_group": "network"
+        }
+      ]
+    },
+    "sameday": {
+      "class_names": [
+        "DarkNexus",
+        "Gafgyt",
+        "Generic",
+        "Mirai",
+        "Rudedevil"
+      ],
+      "steps": [
+        {
+          "k": 0,
+          "n_features": 108,
+          "f1_eval": null,
+          "family_f1": 0.6665181473454527,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.6844146159582402,
+          "next_removed": "sar_network.net-etcp.retrseg",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 1,
+          "n_features": 107,
+          "f1_eval": null,
+          "family_f1": 0.5524103636167818,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.5346194274407964,
+          "next_removed": "sar_serial[0].xmtin",
+          "next_removed_group": "serial"
+        },
+        {
+          "k": 2,
+          "n_features": 106,
+          "f1_eval": null,
+          "family_f1": 0.5524103636167818,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.5346194274407964,
+          "next_removed": "sar_memory.commit",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 3,
+          "n_features": 105,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-udp.odgm",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 4,
+          "n_features": 104,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-sock.rawsck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 5,
+          "n_features": 103,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-udp.idgm",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 6,
+          "n_features": 102,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_memory.avail",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 7,
+          "n_features": 101,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_interrupts[11].all",
+          "next_removed_group": "interrupts"
+        },
+        {
+          "k": 8,
+          "n_features": 100,
+          "f1_eval": null,
+          "family_f1": 0.48253290416646527,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-sock.totsck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 9,
+          "n_features": 99,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_memory.inactive",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 10,
+          "n_features": 98,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_memory.memfree",
+          "next_removed_group": "memory"
+        },
+        {
+          "k": 11,
+          "n_features": 97,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-dev[0].rxpck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 12,
+          "n_features": 96,
+          "f1_eval": null,
+          "family_f1": 0.533790873329136,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.45999999999999996,
+          "next_removed": "sar_network.net-etcp.orsts",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 13,
+          "n_features": 95,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_network.net-tcp.active",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 14,
+          "n_features": 94,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_kernel.dentunusd",
+          "next_removed_group": "kernel"
+        },
+        {
+          "k": 15,
+          "n_features": 93,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_kernel.inode-nr",
+          "next_removed_group": "kernel"
+        },
+        {
+          "k": 16,
+          "n_features": 92,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_network.net-ip.orq",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 17,
+          "n_features": 91,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_network.net-sock.udpsck",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 18,
+          "n_features": 90,
+          "f1_eval": null,
+          "family_f1": 0.500268615992938,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.43721016508996474,
+          "next_removed": "sar_cpu-load[0].soft",
+          "next_removed_group": "cpu-load"
+        },
+        {
+          "k": 19,
+          "n_features": 89,
+          "f1_eval": null,
+          "family_f1": 0.3256012659607395,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.32555555555555554,
+          "next_removed": "sar_network.net-etcp.atmptf",
+          "next_removed_group": "network"
+        },
+        {
+          "k": 20,
+          "n_features": 88,
+          "f1_eval": null,
+          "family_f1": 0.500268615992938,
+          "hash_f1_eval": null,
+          "hash_family_f1": 0.43721016508996474,
+          "next_removed": "sar_network.net-tcp.oseg",
+          "next_removed_group": "network"
+        }
+      ]
+    }
+  }
+}
